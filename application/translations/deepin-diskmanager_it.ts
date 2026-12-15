@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.0" language="it">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="it">
 <context>
     <name>CreateLVWidget</name>
     <message>
@@ -391,131 +393,131 @@ lo formatterà e rimuoverà la sua password.</translation>
         <translation>Inizializzazione dati...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="241"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="662"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="753"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="256"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="677"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="768"/>
         <source>Mounting %1 ...</source>
         <translation>Monto %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="248"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="669"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="760"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="263"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="684"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="775"/>
         <source>Unmounting %1 ...</source>
         <translation>Smonto %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="287"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="302"/>
         <source>Resizing %1 ...</source>
         <translation>Ridimensiono %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="294"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="309"/>
         <source>Creating a new partition...</source>
         <translation>Creo una nuova partizione...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="453"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="468"/>
         <source>Deleting %1 ...</source>
         <translation>Elimino %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="505"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="520"/>
         <source>Creating a partition table of %1 ...</source>
         <translation>Creo una tabella di partizioni per %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="507"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="522"/>
         <source>Replacing the partition table of %1 ...</source>
         <translation>Sostituisco la tabella partizioni di %1...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="629"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="644"/>
         <source>Creating...</source>
         <translation>Creazione...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="636"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="643"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="651"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="658"/>
         <source>Deleting...</source>
         <translation>Eliminazione...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="655"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="670"/>
         <source>Resizing space...</source>
         <translation>Ridimensionamento in corso...</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="693"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="852"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
         <translation>Crittografia AES</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="695"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
         <translation>Crittografia SM4</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="781"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
         <translation>Impossibile crittografare %1, riprova!</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="785"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
         <translation>Impossibile decrittografare %1, riprova!</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="789"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
         <translation>%1 non è riuscito a chiudere la mappa crittografica</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
         <translation>Impossibile creare le partizioni, riprova!</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
         <translation>Impossibile creare il file system %1, riprova!</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
         <source>Failed to submit the request to the kernel</source>
         <translation>Impossibile inviare la richiesta al kernel</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="808"/>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
         <translation>Errore parametro DBUS</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="812"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
         <translation>Impossibile montare %1</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="816"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
         <translation>%1 non è riuscito a creare cartelle di montaggio</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="820"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
         <translation>%1 non è riuscito a modificare il proprietario delle cartelle di montaggio</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="824"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
         <source>Creating partition table failed</source>
         <translation>Creazione tabella partizioni fallita</translation>
     </message>
     <message>
-        <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
+        <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
         <translation>Impossibile creare un volume logico, riprova!</translation>
     </message>
@@ -623,50 +625,50 @@ lo formatterà e rimuoverà la sua password.</translation>
         <translation>Crea tabella partizioni</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="151"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="156"/>
         <source>Delete partition</source>
         <translation>Elimina partizione</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="206"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="211"/>
         <source>Delete volume group</source>
         <translation>Elimina gruppo volume</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="212"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="587"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="217"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>Create logical volume</source>
         <translation>Crea un volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="237"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="242"/>
         <source>Delete logical volume</source>
         <translation>Elimina volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="280"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="280"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
         <translation>Il controllo dello stato non supporta questo tipo di dispositivo.</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="317"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="322"/>
         <source>Please unmount all partitions in the disk first</source>
         <translation>Per favore smonta prima tutte le partizioni del disco</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="317"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="558"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="611"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="322"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="563"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="329"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="334"/>
         <source>All partitions in this disk will be merged and all data
  will be lost if creating a new partition table,
  please take it carefully</source>
@@ -675,206 +677,206 @@ andranno persi se si crea una nuova tabella delle partizioni,
 per favore presta con attenzione</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="329"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="334"/>
         <source>Proceed</source>
         <translation>Procedi</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="329"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="368"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="400"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="416"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="571"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="624"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="334"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="373"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="405"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="421"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="576"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="629"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="355"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="360"/>
         <source>No errors found in the partition table</source>
         <translation>Nessun errore rilevato nella tabella partizioni</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="368"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="373"/>
         <source>Do you want to hide this partition?</source>
         <translation>Desideri nascondere questa partizione?</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="368"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="373"/>
         <source>Hide</source>
         <translation>Nascondi</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="375"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="380"/>
         <source>Failed to hide the partition: unable to lock it</source>
         <translation>Impossibile nascondere la partizione: impossibile bloccarla</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="383"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="388"/>
         <source>You can only hide the unmounted partition</source>
         <translation>Puoi nascondere solo le partizioni non montate</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="400"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="405"/>
         <source>Do you want to unhide this partition?</source>
         <translation>Desideri mostrare questa partizione?</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="400"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="405"/>
         <source>Unhide</source>
         <translation>Mostra</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="416"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="421"/>
         <source>Are you sure you want to delete this partition?</source>
         <translation>Sicuro di voler eliminare questa partizione?</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="416"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="421"/>
         <source>You will lose all data in it</source>
         <translation>Perderai tutti i dati in essa contenuti</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="416"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="571"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="624"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="421"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="576"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="629"/>
         <source>Delete</source>
         <translation>Elimina</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="423"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="428"/>
         <source>Failed to delete the partition: unable to lock it</source>
         <translation>Eliminazione partizione fallita: impossibile bloccarla</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="438"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="443"/>
         <source>Hide the partition successfully</source>
         <translation>Partizione nascosta con successo</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="443"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="448"/>
         <source>Failed to hide the partition</source>
         <translation>Impossibile nascondere la partizione</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="453"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="458"/>
         <source>Unhide the partition successfully</source>
         <translation>Partizione resa visibile con successo</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="458"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="463"/>
         <source>Failed to unhide the partition</source>
         <translation>Impossibile rendere visibile la partizione</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="474"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="479"/>
         <source>Delete the partition successfully</source>
         <translation>Partizione eliminata con successo</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="482"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="487"/>
         <source>Failed to find the disk</source>
         <translation>Individuazione disco fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="486"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="491"/>
         <source>Failed to get the partition info</source>
         <translation>Ottenimento info partizione fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="490"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="495"/>
         <source>Failed to delete the partition</source>
         <translation>Eliminazione partizione fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="494"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="499"/>
         <source>Failed to submit the request to the kernel</source>
         <translation>Impossibile inviare la richiesta al kernel</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="501"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="506"/>
         <source>Failed to delete the partition: %1</source>
         <translation>Eliminazione partizione fallita: %1</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="511"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="516"/>
         <source>Unmounting successful</source>
         <translation>Smontaggio riuscito</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="516"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="521"/>
         <source>Unmounting failed</source>
         <translation>Smontaggio fallito</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="527"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="532"/>
         <source>Creating partition table successful</source>
         <translation>Creazione tabella partizioni riuscita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="531"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="536"/>
         <source>Replacing partition table successful</source>
         <translation>Sostituzione tabella partizioni riuscita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="539"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="544"/>
         <source>Creating partition table failed</source>
         <translation>Creazione tabella partizioni fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="543"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="548"/>
         <source>Replacing partition table failed</source>
         <translation>Sostituzione tabella partizioni fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="558"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="563"/>
         <source>Unmount all logical volumes in %1 first</source>
         <translation>Smonta prima tutti i volumi logici in %1</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="570"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="623"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="575"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
         <translation>I dati non potranno essere recuperati una volta cancellati, si prega di confermare prima di procedere</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="587"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
         <translation>I dischi verranno formattati se si crea un volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="611"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>Unmount %1 first</source>
         <translation>Smonta prima %1</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="652"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
         <translation>Il gruppo di volumi logici è occupato e non può essere eliminato. Si prega di riprovare dopo il riavvio.</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="657"/>
-        <location filename="../widgets/devicelistwidget.cpp" line="694"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="662"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
         <translation>Il volume logico è occupato e non può essere eliminato. Si prega di riprovare dopo il riavvio.</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="662"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="667"/>
         <source>Failed to delete the logical volume group</source>
         <translation>Impossibile eliminare il gruppo di volumi logici</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="699"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="704"/>
         <source>Failed to delete the logical volume</source>
         <translation>Impossibile eliminare il volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="806"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="811"/>
         <source>Volume Groups</source>
         <translation>Gruppi volume</translation>
     </message>
     <message>
-        <location filename="../widgets/devicelistwidget.cpp" line="860"/>
+        <location filename="../widgets/devicelistwidget.cpp" line="865"/>
         <source>Disks</source>
         <translation>Dischi</translation>
     </message>
@@ -882,245 +884,245 @@ per favore presta con attenzione</translation>
 <context>
     <name>DiskBadSectorsDialog</name>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="35"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="36"/>
         <source>Verify or repair bad sectors</source>
         <translation>Verifica o ripara i settori danneggiati</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="63"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="115"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1203"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="66"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="118"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1262"/>
         <source>Verify:</source>
         <translation>Verifica:</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="68"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="71"/>
         <source>Cylinders</source>
         <translation>Cilindri</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="69"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="72"/>
         <source>Sectors</source>
         <translation>Settori</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="70"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="73"/>
         <source>MB</source>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="111"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="116"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1204"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="114"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="119"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1263"/>
         <source>Method:</source>
         <translation>Metodo:</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="126"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
         <translation>Giri</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="127"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
         <source>Timeout</source>
         <translation>Timeout</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="169"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="172"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="202"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="205"/>
         <source>Result:</source>
         <translation>Risultato:</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="226"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="229"/>
         <source>Excellent</source>
         <translation>Eccellente</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="233"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="236"/>
         <source>Damaged</source>
         <translation>Danneggiato</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="240"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="243"/>
         <source>Unknown</source>
         <translation>Sconosciuto</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="268"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="271"/>
         <source>Exit</source>
         <comment>button</comment>
         <translation>Esci</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="273"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="276"/>
         <source>Reset</source>
         <comment>button</comment>
         <translation>Reset</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="279"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="282"/>
         <source>Repair</source>
         <translation>Ripara</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="285"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="288"/>
         <source>Start Verify</source>
         <translation>Inizia la verifica</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="290"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="293"/>
         <source>Stop</source>
         <comment>button</comment>
         <translation>Stop</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="295"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="298"/>
         <source>Continue</source>
         <comment>button</comment>
         <translation>Continua</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="300"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="303"/>
         <source>Verify Again</source>
         <translation>Verifica nuovamente</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="305"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="308"/>
         <source>Done</source>
         <comment>button</comment>
         <translation>Fatto</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="336"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="581"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="739"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="863"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="909"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="992"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1087"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="339"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="584"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="774"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="910"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="962"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1051"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1146"/>
         <source>Time elapsed:</source>
         <translation>Tempo trascorso:</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="341"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="582"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="745"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="757"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="864"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="910"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="993"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1012"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1060"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1093"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="344"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="585"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="780"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="792"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="911"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="963"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1052"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1071"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1119"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1152"/>
         <source>Time left:</source>
         <translation>Tempo rimanente:</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="721"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="729"/>
         <source>Verifying cylinder: %1</source>
         <translation>Verifica cilindro: %1</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="759"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="794"/>
         <source>Verify completed</source>
         <translation>Verifica completata</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="781"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="816"/>
         <source>Disk verify completed. %1 bad blocks found.</source>
         <translation>Verifica disco completata. %1 settori danneggiati trovati.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="781"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="952"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="816"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1011"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="948"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1007"/>
         <source>The verifying disk contains mounted partitions, so you cannot repair it.</source>
         <translation>Il disco in analisi contiene partizioni montate, quindi non puoi ripararle</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="950"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1009"/>
         <source>Please unmount partitions and then repair the disk.</source>
         <translation>Per cortesia smonta le partizioni e successivamente potrai riparare il disco.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="960"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1019"/>
         <source>Warning</source>
         <translation>Attenzione</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="965"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1024"/>
         <source>Bad sector repairing cannot recover files,</source>
         <translation>La riparazione dei settori danneggiati non può recuperare i file,</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="966"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1025"/>
         <source>but destroys data on and near bad sectors instead.</source>
         <translation>bensì distrugge i dati sui settori danneggiati e limitrofi.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="967"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1026"/>
         <source>Please back up all data before repair.</source>
         <translation>Effettua un backup dei dati prima di tentare la riparazione.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="981"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1140"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1167"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1040"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1199"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1226"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="982"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1041"/>
         <source>Start Repair</source>
         <translation>Avvia riparazione</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1028"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1087"/>
         <source>Repairing cylinder: %1</source>
         <translation>Riparazione cilindro: %1</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1065"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1124"/>
         <source>Repair completed. Cylinder: %1 repaired.</source>
         <translation>Riparazione completata: Cilindro: %1 riparato.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1068"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1127"/>
         <source>Disk repair completed. %1 bad blocks repaired.</source>
         <translation>Riparazione disco completata: %1 settori riparati.</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1139"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1198"/>
         <source>Verifying for bad sectors, exit now?</source>
         <translation>Verifica in corso, desideri uscire?</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1139"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1198"/>
         <source>The verified information will not be reserved</source>
         <translation>Le informazioni verificate non saranno riservate</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1140"/>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1167"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1199"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1226"/>
         <source>Exit</source>
         <translation>Esci</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1166"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1225"/>
         <source>Repairing bad sectors, exit now?</source>
         <translation>Riparazione settori danneggiati in corso, desideri uscire?</translation>
     </message>
     <message>
-        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1166"/>
+        <location filename="../widgets/diskbadsectorsdialog.cpp" line="1225"/>
         <source>The repairing information will not be reserved</source>
         <translation>Le informazioni verificate non saranno riservate</translation>
     </message>
@@ -1133,122 +1135,122 @@ per favore presta con attenzione</translation>
         <translation>Verifica stato di salute</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="77"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="55"/>
         <source>Serial number</source>
         <translation>Numero di serie</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="87"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="63"/>
         <source>Storage</source>
         <translation>Archiviazione</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="109"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="83"/>
         <source>Health Status</source>
         <translation>Stato di salute</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="124"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="97"/>
         <source>Good</source>
         <translation>Buono</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="130"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="103"/>
         <source>Damaged</source>
         <translation>Danneggiato</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="136"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="109"/>
         <source>Unknown</source>
         <translation>Sconosciuto</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="155"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="128"/>
         <source>Temperature</source>
         <translation>Temperatura</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="220"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="401"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="179"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="359"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="221"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="401"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="180"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="359"/>
         <source>Status</source>
         <translation>Stato</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="222"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="401"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="181"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="359"/>
         <source>Current</source>
         <translation>Corrente</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="223"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="401"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="182"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="359"/>
         <source>Worst</source>
         <translation>Peggiore</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="224"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="402"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="183"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="360"/>
         <source>Threshold</source>
         <translation>Soglia</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="225"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="402"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="184"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="360"/>
         <source>Raw Value</source>
         <translation>Valore grezzo</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="226"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="402"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="185"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="360"/>
         <source>Attribute name</source>
         <translation>Nome attributo</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="323"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="282"/>
         <source>Status: (G: Good | W: Warning | D: Damaged | U: Unknown)</source>
         <translation>Stato: (G: Buono | W: Attenzione | D: Danneggiato | U: Sconosciuto)</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="327"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="329"/>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="433"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="285"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="287"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="391"/>
         <source>Export</source>
         <comment>button</comment>
         <translation>Esporta</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="368"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="326"/>
         <source>Save File</source>
         <translation>Salva file</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="368"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="326"/>
         <source>Text files (*.txt)</source>
         <translation>File di testo (*.txt)</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="382"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="340"/>
         <source>Wrong path</source>
         <translation>Percorso errato</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="390"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="348"/>
         <source>You do not have permission to access this path</source>
         <translation>Non hai l&apos;autorizzazione per accedere a questo percorso</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="420"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="378"/>
         <source>Export successful</source>
         <translation>Esportazione riuscita</translation>
     </message>
     <message>
-        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="423"/>
+        <location filename="../widgets/diskhealthdetectiondialog.cpp" line="381"/>
         <source>Export failed</source>
         <translation>Esportazione fallita</translation>
     </message>
@@ -1263,12 +1265,12 @@ per favore presta con attenzione</translation>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1393,187 +1395,187 @@ per favore presta con attenzione</translation>
 <context>
     <name>FormateDialog</name>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="82"/>
+        <location filename="../widgets/formatedialog.cpp" line="80"/>
         <source>Wipe %1</source>
         <translation>Cancellazione %1</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="83"/>
+        <location filename="../widgets/formatedialog.cpp" line="81"/>
         <source>It will erase all data on this disk, which will not be recovered</source>
         <translation>Cancellerà tutti i dati su questo disco, che non saranno più recuperabili</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="94"/>
+        <location filename="../widgets/formatedialog.cpp" line="89"/>
         <source>Name:</source>
         <translation>Nome:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="105"/>
+        <location filename="../widgets/formatedialog.cpp" line="100"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="107"/>
+        <location filename="../widgets/formatedialog.cpp" line="102"/>
         <source>File system:</source>
         <translation>File system:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="137"/>
+        <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
         <translation>Crittografia AES</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="140"/>
+        <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
         <translation>Crittografia SM4</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="154"/>
+        <location filename="../widgets/formatedialog.cpp" line="149"/>
         <source>Security:</source>
         <translation>Sicurezza:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="167"/>
-        <location filename="../widgets/formatedialog.cpp" line="171"/>
+        <location filename="../widgets/formatedialog.cpp" line="162"/>
+        <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Fast</source>
         <translation>Veloce</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="167"/>
-        <location filename="../widgets/formatedialog.cpp" line="171"/>
+        <location filename="../widgets/formatedialog.cpp" line="162"/>
+        <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Secure</source>
         <translation>Sicuro</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="171"/>
+        <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Advanced</source>
         <translation>Avanzato</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="185"/>
-        <location filename="../widgets/formatedialog.cpp" line="477"/>
+        <location filename="../widgets/formatedialog.cpp" line="177"/>
+        <location filename="../widgets/formatedialog.cpp" line="466"/>
         <source>It only deletes the partition info without erasing the files on the disk. Disk recovery tools may recover the files at a certain probability.</source>
         <translation>Elimina solo le informazioni sulla partizione senza cancellare i file sul disco. Con una certa probabilità gli strumenti di ripristino del disco possono recuperare i file.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="191"/>
+        <location filename="../widgets/formatedialog.cpp" line="183"/>
         <source>Wiping method:</source>
         <translation>Metodo di cancellazione:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="203"/>
+        <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>DoD 5220.22-M, 7 passes</source>
         <translation>DoD 5220.22-M, 7 superato</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="203"/>
+        <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>Gutmann, 35 passes</source>
         <translation>Gutmann, 35 passato</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="264"/>
+        <location filename="../widgets/formatedialog.cpp" line="252"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="268"/>
+        <location filename="../widgets/formatedialog.cpp" line="256"/>
         <source>Wipe</source>
         <comment>button</comment>
         <translation>Cancella</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="315"/>
+        <location filename="../widgets/formatedialog.cpp" line="304"/>
         <source>Failed to find the disk</source>
         <translation>Individuazione disco fallita</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="318"/>
+        <location filename="../widgets/formatedialog.cpp" line="307"/>
         <source>The action cannot be undone, please proceed with caution</source>
         <translation>L&apos;azione non può essere annullata, si prega di procedere con cautela</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="320"/>
+        <location filename="../widgets/formatedialog.cpp" line="309"/>
         <source>LV name:</source>
         <translation>Nome LV:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="324"/>
+        <location filename="../widgets/formatedialog.cpp" line="313"/>
         <source>LV name</source>
         <translation>Nome LV</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="326"/>
+        <location filename="../widgets/formatedialog.cpp" line="315"/>
         <source>LV file system:</source>
         <translation>File system LV:</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="328"/>
-        <location filename="../widgets/formatedialog.cpp" line="527"/>
+        <location filename="../widgets/formatedialog.cpp" line="317"/>
+        <location filename="../widgets/formatedialog.cpp" line="516"/>
         <source>You may be able to recover files after the wipe.</source>
         <translation>Potresti essere in grado di recuperare i file dopo la cancellazione.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="331"/>
+        <location filename="../widgets/formatedialog.cpp" line="320"/>
         <source>Failed to submit the request to the kernel</source>
         <translation>Impossibile inviare la richiesta al kernel</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="379"/>
-        <location filename="../widgets/formatedialog.cpp" line="391"/>
-        <location filename="../widgets/formatedialog.cpp" line="412"/>
-        <location filename="../widgets/formatedialog.cpp" line="424"/>
+        <location filename="../widgets/formatedialog.cpp" line="368"/>
+        <location filename="../widgets/formatedialog.cpp" line="380"/>
+        <location filename="../widgets/formatedialog.cpp" line="401"/>
+        <location filename="../widgets/formatedialog.cpp" line="413"/>
         <source>The length exceeds the limit</source>
         <translation>La lunghezza risulta eccessiva</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="442"/>
+        <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
         <translation>Utilizzare l&apos;algoritmo standard aes-xts-plain64 per crittografare il disco. Dovresti decifrarlo prima di montarlo di nuovo.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="452"/>
+        <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
         <translation>Utilizzare l&apos;algoritmo crittografico sm4-xts-plain per crittografare il disco. Dovresti decifrarlo prima di montarlo di nuovo. I sistemi operativi che non supportano l&apos;algoritmo di crittografia in questione non saranno in grado di decrittografare il disco.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="492"/>
+        <location filename="../widgets/formatedialog.cpp" line="481"/>
         <source>It is a one-time secure wipe that complies with NIST 800-88 and writes 0, 1, and random data to the entire disk once. You will not be able to recover files, and the process will be slow.</source>
         <translation>È una cancellazione sicura conforme allo standard NIST 800-88 e scrive 0, 1 e dati casuali sull&apos;intero disco. Non sarai in grado di recuperare i file ed il processo di cancellazione sarà molto lento.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="507"/>
+        <location filename="../widgets/formatedialog.cpp" line="496"/>
         <source>It writes 0, 1, and random data to the entire disk several times. You can set the number of times to erase disks and overwrite data, but the process will be very slow.</source>
         <translation>Scrive 0, 1 e dati casuali sull&apos;intero disco per più volte. È possibile impostare il numero di volte in cui cancellare i dischi e sovrascrivere i dati, ma il processo sarà molto lento.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="540"/>
+        <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
         <translation>Non sarai in grado di recuperare i file dopo la cancellazione e il processo sarà lento.</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="612"/>
+        <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
         <translation>Per evitare di perdere la password, eseguire il backup della password e conservarla correttamente!</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="613"/>
+        <location filename="../widgets/formatedialog.cpp" line="602"/>
         <source>OK</source>
         <comment>button</comment>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="690"/>
+        <location filename="../widgets/formatedialog.cpp" line="679"/>
         <source>Wiping %1</source>
         <translation>Cancellazione %1</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="718"/>
+        <location filename="../widgets/formatedialog.cpp" line="707"/>
         <source>&quot;%1&quot; wiped</source>
         <translation>&quot;%1&quot; cancellato</translation>
     </message>
     <message>
-        <location filename="../widgets/formatedialog.cpp" line="725"/>
+        <location filename="../widgets/formatedialog.cpp" line="714"/>
         <source>Failed to wipe %1</source>
         <translation>Impossibile cancellare %1</translation>
     </message>
@@ -1637,12 +1639,12 @@ per favore presta con attenzione</translation>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
@@ -1701,7 +1703,7 @@ per favore presta con attenzione</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="100"/>
+        <location filename="../widgets/mainwindow.cpp" line="104"/>
         <source>Refresh</source>
         <translation>Aggiorna</translation>
     </message>
@@ -1869,7 +1871,7 @@ per favore presta con attenzione</translation>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="139"/>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="143"/>
-        <location filename="../widgets/customcontrol/partitionwidget.cpp" line="1091"/>
+        <location filename="../widgets/customcontrol/partitionwidget.cpp" line="1114"/>
         <source>Disk:</source>
         <translation>Disco:</translation>
     </message>
@@ -1877,7 +1879,7 @@ per favore presta con attenzione</translation>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="151"/>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="313"/>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="357"/>
-        <location filename="../widgets/customcontrol/partitionwidget.cpp" line="1092"/>
+        <location filename="../widgets/customcontrol/partitionwidget.cpp" line="1115"/>
         <source>File system:</source>
         <translation>File system:</translation>
     </message>
@@ -2076,12 +2078,12 @@ per favore presta con attenzione</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="99"/>
+        <location filename="../main.cpp" line="78"/>
         <source>Disk Utility</source>
         <translation>Gestore Disco</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="107"/>
+        <location filename="../main.cpp" line="86"/>
         <source>Disk Utility is a disk management tool for creating, reorganizing and formatting partitions.</source>
         <translation>Il Gestore Dischi è uno strumento di gestione del disco per la creazione, la riorganizzazione e la formattazione delle partizioni.
 Localizzazione italiana a cura di Massimo A. Carofano.</translation>
@@ -2255,16 +2257,16 @@ Localizzazione italiana a cura di Massimo A. Carofano.</translation>
 <context>
     <name>SizeInfoWidget</name>
     <message>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="257"/>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="341"/>
-        <source> Capacity:</source>
-        <translation> Capacità:</translation>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
+        <source>Available:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="297"/>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="301"/>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="381"/>
-        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="384"/>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="310"/>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="390"/>
+        <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="393"/>
         <source>Used:</source>
         <translation>Utilizzato:</translation>
     </message>
@@ -2300,7 +2302,7 @@ Localizzazione italiana a cura di Massimo A. Carofano.</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="38"/>
-        <location filename="../widgets/titlewidget.cpp" line="441"/>
+        <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>Create volume group</source>
         <translation>Crea gruppo volume</translation>
     </message>
@@ -2321,82 +2323,82 @@ Localizzazione italiana a cura di Massimo A. Carofano.</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="54"/>
-        <location filename="../widgets/titlewidget.cpp" line="338"/>
+        <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>Create logical volume</source>
         <translation>Crea un volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="172"/>
+        <location filename="../widgets/titlewidget.cpp" line="200"/>
         <source>Cannot recognize its partition table</source>
         <translation>Impossibile riconoscere la tabella partizioni</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="218"/>
+        <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
         <translation>Impossibile montare il dispositivo: non è stato trovato alcun file system o il file system non è supportato</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="219"/>
-        <location filename="../widgets/titlewidget.cpp" line="318"/>
-        <location filename="../widgets/titlewidget.cpp" line="362"/>
-        <location filename="../widgets/titlewidget.cpp" line="396"/>
-        <location filename="../widgets/titlewidget.cpp" line="412"/>
-        <location filename="../widgets/titlewidget.cpp" line="426"/>
-        <location filename="../widgets/titlewidget.cpp" line="462"/>
-        <location filename="../widgets/titlewidget.cpp" line="575"/>
+        <location filename="../widgets/titlewidget.cpp" line="247"/>
+        <location filename="../widgets/titlewidget.cpp" line="346"/>
+        <location filename="../widgets/titlewidget.cpp" line="390"/>
+        <location filename="../widgets/titlewidget.cpp" line="424"/>
+        <location filename="../widgets/titlewidget.cpp" line="440"/>
+        <location filename="../widgets/titlewidget.cpp" line="454"/>
+        <location filename="../widgets/titlewidget.cpp" line="490"/>
+        <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="318"/>
-        <location filename="../widgets/titlewidget.cpp" line="412"/>
+        <location filename="../widgets/titlewidget.cpp" line="346"/>
+        <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
         <translation>Il file system non supporta la regolazione dello spazio</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="338"/>
+        <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
         <translation>I dischi verranno formattati se si crea un volume logico</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="362"/>
-        <location filename="../widgets/titlewidget.cpp" line="396"/>
-        <location filename="../widgets/titlewidget.cpp" line="575"/>
+        <location filename="../widgets/titlewidget.cpp" line="390"/>
+        <location filename="../widgets/titlewidget.cpp" line="424"/>
+        <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
         <translation>Smonta %</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="374"/>
-        <location filename="../widgets/titlewidget.cpp" line="474"/>
+        <location filename="../widgets/titlewidget.cpp" line="402"/>
+        <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
         <translation>I dati non potranno essere recuperati una volta cancellati, si prega di confermare prima di procedere</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="375"/>
-        <location filename="../widgets/titlewidget.cpp" line="475"/>
+        <location filename="../widgets/titlewidget.cpp" line="403"/>
+        <location filename="../widgets/titlewidget.cpp" line="503"/>
         <source>Delete</source>
         <translation>Elimina</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="375"/>
-        <location filename="../widgets/titlewidget.cpp" line="475"/>
+        <location filename="../widgets/titlewidget.cpp" line="403"/>
+        <location filename="../widgets/titlewidget.cpp" line="503"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="425"/>
+        <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
         <translation>Per garantire il normale utilizzo del backup e ripristino del sistema, 
 rootA e rootB dovrebbero essere ridimensionati allo stesso valore</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="441"/>
+        <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>The disks will be formatted if you create a volume group</source>
         <translation>I dischi verranno formattati se crei un gruppo di volumi</translation>
     </message>
     <message>
-        <location filename="../widgets/titlewidget.cpp" line="462"/>
+        <location filename="../widgets/titlewidget.cpp" line="490"/>
         <source>Unmount all logical volumes in %1 first</source>
         <translation>Smonta prima tutti i volumi logici in %1</translation>
     </message>

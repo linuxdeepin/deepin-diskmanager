@@ -5,7 +5,7 @@ mode = developer
 
 [deepin-disk-utility.deepin-disk-utility]
 file_filter = translations/deepin-diskmanager_<lang>.ts
-source_file = translations/deepin-diskmanager_en_US.ts
+source_file = translations/deepin-diskmanager.ts
 source_lang = en_US
 type = QT
 

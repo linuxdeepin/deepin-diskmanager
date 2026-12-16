@@ -101,22 +101,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="697"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo estándar aes-xts-plain64 para cifrar el disco. Debe descifrarlo antes de volver a montarlo.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="703"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo criptográfico estatal sm4-xts-plain para cifrar el disco. Debe descifrarlo antes de volver a montarlo. Los sistemas operativos que no admiten el algoritmo criptográfico estatal no podrán descifrar el disco.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Para cifrar un volumen, debe ser mayor de 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡Para evitar perder la contraseña, haga una copia de seguridad y guárdela adecuadamente!</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -184,12 +184,12 @@
         <location filename="../widgets/createvgwidget.cpp" line="1885"/>
         <location filename="../widgets/createvgwidget.cpp" line="1948"/>
         <source>Capacity selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacidad seleccionada: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="98"/>
         <source>The selected disks will be converted to dynamic disks, and you will not be able to start installed operating systems from the disks.</source>
-        <translation type="unfinished"></translation>
+        <translation>Los discos seleccionados se convertirán en discos dinámicos y no podrá iniciar los sistemas operativos instalados desde ellos.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="148"/>
@@ -216,7 +216,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="281"/>
         <source>Selected disks/partitions</source>
-        <translation type="unfinished"></translation>
+        <translation>Discos/particiones seleccionados</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="318"/>
@@ -273,22 +273,22 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="769"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>No menos que la capacidad usada, por favor</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="774"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>No más que la capacidad máxima, por favor</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>Existen muchos datos en %1, </translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="793"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>lo que puede tardar mucho tiempo en respaldarse.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="794"/>
@@ -310,7 +310,8 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Añadir el disco/partición a un grupo de volúmenes lógicos 
+lo formateará y eliminará su contraseña.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -322,28 +323,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1904"/>
         <source>Not enough space to back up data on %1, please clear disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay espacio suficiente para respaldar los datos en %1; libere espacio en el disco</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2069"/>
         <source>Existing volume group, creation failed. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>El grupo de volúmenes ya existe; la creación falló. Vuelva a intentarlo tras reiniciar.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2073"/>
         <source>Failed to create a physical volume. Please refresh Disk Utility and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo crear el volumen físico. Actualice el Administrador de discos e inténtelo de nuevo.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2077"/>
         <source>Device input/output error. Please try again after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Error de entrada/salida del dispositivo. Vuelva a intentarlo tras reiniciar.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2130"/>
         <location filename="../widgets/createvgwidget.cpp" line="2137"/>
         <source>Refreshing the page to reload disks</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizando la página para recargar los discos</translation>
     </message>
 </context>
 <context>
@@ -450,39 +451,39 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Cifrado AES</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Cifrado SM4</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡No se pudo cifrar %1, inténtelo de nuevo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo descifrar %1, ¡Inténtelo de nuevo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 no pudo cerrar el mapa criptográfico</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudieron crear las particiones. ¡Inténtelo de nuevo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo crear el sistema de archivos %1, ¡Inténtelo de nuevo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
@@ -493,22 +494,22 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>Error de parámetro de DBUS</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo montar %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 no pudo crear las carpetas de montaje</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 no pudo cambiar el propietario de las carpetas de montaje</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
@@ -518,7 +519,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo crear el volumen lógico. ¡Inténtelo de nuevo!</translation>
     </message>
 </context>
 <context>
@@ -526,22 +527,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="39"/>
         <source>Enter the password to decrypt the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca la contraseña para descifrar el disco</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="51"/>
         <source>Enter the password to decrypt the volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca la contraseña para descifrar el grupo de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="66"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca una contraseña </translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="71"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Indicio de contraseña</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="119"/>
@@ -553,42 +554,42 @@ will format it and remove its password.</source>
         <location filename="../widgets/decryptdialog.cpp" line="124"/>
         <source>Decrypt</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Descifrar</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="291"/>
         <source>Decrypting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Descifrando...</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="190"/>
         <source>Please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Inténtelo de nuevo en %1 minutos</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="271"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>La contraseña no puede estar vacía</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="309"/>
         <source>Decryption failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Error al descifrar</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="325"/>
         <source>Password locked, please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Contraseña bloqueada; vuelva a intentarlo dentro de %1 minutos</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="327"/>
         <source>Wrong password, %1 chances left</source>
-        <translation type="unfinished"></translation>
+        <translation>Contraseña incorrecta, quedan %1 intentos</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="329"/>
         <source>Wrong password, only one chance left</source>
-        <translation type="unfinished"></translation>
+        <translation>Contraseña incorrecta, queda solo un intento</translation>
     </message>
 </context>
 <context>
@@ -631,18 +632,18 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="211"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar grupo de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="217"/>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Crear volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="242"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
@@ -652,7 +653,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
-        <translation type="unfinished"></translation>
+        <translation>La comprobación de estado no admite este tipo de dispositivo.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
@@ -830,54 +831,54 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="563"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmonte primero todos los volúmenes lógicos en %1</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="575"/>
         <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Los datos no se podrán recuperar si se eliminan; confirme antes de continuar</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Los discos se formatearán si crea un volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmonte %1 primero</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>El grupo de volúmenes lógicos está ocupado y no se puede eliminar. Vuelva a intentarlo tras reiniciar.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="662"/>
         <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>El volumen lógico está ocupado y no se puede eliminar. Vuelva a intentarlo tras reiniciar.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="667"/>
         <source>Failed to delete the logical volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo eliminar el grupo de volúmenes lógicos</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="704"/>
         <source>Failed to delete the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo eliminar el volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="811"/>
         <source>Volume Groups</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupos de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="865"/>
         <source>Disks</source>
-        <translation type="unfinished"></translation>
+        <translation>Discos</translation>
     </message>
 </context>
 <context>
@@ -919,7 +920,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Rondas</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
@@ -1264,12 +1265,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1421,12 +1422,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Cifrado AES</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Cifrado SM4</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="149"/>
@@ -1491,7 +1492,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="307"/>
         <source>The action cannot be undone, please proceed with caution</source>
-        <translation type="unfinished"></translation>
+        <translation>La acción no se puede deshacer; proceda con precaución</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="309"/>
@@ -1501,7 +1502,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="313"/>
         <source>LV name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nombre de LV</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="315"/>
@@ -1512,7 +1513,7 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/formatedialog.cpp" line="317"/>
         <location filename="../widgets/formatedialog.cpp" line="516"/>
         <source>You may be able to recover files after the wipe.</source>
-        <translation type="unfinished"></translation>
+        <translation>Es posible que pueda recuperar archivos después del borrado.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="320"/>
@@ -1530,12 +1531,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo estándar aes-xts-plain64 para cifrar el disco. Debe descifrarlo antes de volver a montarlo.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo criptográfico estatal sm4-xts-plain para cifrar el disco. Debe descifrarlo antes de volver a montarlo. Los sistemas operativos que no admiten el algoritmo criptográfico estatal no podrán descifrar el disco.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
@@ -1550,12 +1551,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>No podrá recuperar archivos después del borrado y el proceso será lento.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡Para evitar perder la contraseña, haga una copia de seguridad y guárdela adecuadamente!</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1638,17 +1639,17 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
         <source>LV count:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cantidad de LV:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="490"/>
@@ -1659,18 +1660,18 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/infoshowwidget.cpp" line="495"/>
         <location filename="../widgets/infoshowwidget.cpp" line="498"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupo de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="568"/>
         <source>Volume name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nombre del volumen:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="573"/>
         <location filename="../widgets/infoshowwidget.cpp" line="576"/>
         <source>Logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Volumen lógico</translation>
     </message>
 </context>
 <context>
@@ -1696,7 +1697,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="179"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupo de volúmenes</translation>
     </message>
 </context>
 <context>
@@ -1952,12 +1953,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo estándar aes-xts-plain64 para cifrar el disco. Si está cifrado, debe descifrarlo antes de montarlo.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Use el algoritmo criptográfico estatal sm4-xts-plain para cifrar el disco. Si está cifrado, debe descifrarlo antes de montarlo. Los sistemas operativos que no admiten el algoritmo criptográfico estatal no podrán descifrar el disco.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1967,17 +1968,17 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="862"/>
         <source>To encrypt a partition, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Para cifrar una partición, debe ser mayor de 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Establezca una contraseña para cifrar la nueva partición</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡Para evitar perder la contraseña, haga una copia de seguridad y guárdela adecuadamente!</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -1997,47 +1998,47 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="53"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="155"/>
         <source>Set a password to encrypt %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Establezca una contraseña para cifrar %1</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>La contraseña no se puede restablecer ni recuperar en línea</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Contraseña</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="64"/>
         <source>Repeat password</source>
-        <translation type="unfinished"></translation>
+        <translation>Repetir contraseña</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="69"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Indicio de contraseña</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="73"/>
         <source>(Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Recomendado)</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="83"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca una contraseña </translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="89"/>
         <source>Enter the password again</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca la contraseña de nuevo</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="95"/>
         <source>Enter a password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduzca una sugerencia de contraseña</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="137"/>
@@ -2056,22 +2057,22 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="196"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="230"/>
         <source>The password exceeds the maximum length</source>
-        <translation type="unfinished"></translation>
+        <translation>La contraseña supera la longitud máxima</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="223"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>La contraseña no puede estar vacía</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="237"/>
         <source>Passwords do not match</source>
-        <translation type="unfinished"></translation>
+        <translation>Las contraseñas no coinciden</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="244"/>
         <source>The password hint should differ from the password</source>
-        <translation type="unfinished"></translation>
+        <translation>La sugerencia de contraseña debe ser diferente de la contraseña</translation>
     </message>
 </context>
 <context>
@@ -2092,12 +2093,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="52"/>
         <source>Are you sure you want to delete the physical volume?</source>
-        <translation type="unfinished"></translation>
+        <translation>¿Seguro que desea eliminar el volumen físico?</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="58"/>
         <source>To prevent data loss, back up data in the physical volume before deleting it</source>
-        <translation type="unfinished"></translation>
+        <translation>Para evitar la pérdida de datos, haga una copia de seguridad de los datos del volumen físico antes de eliminarlo</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="65"/>
@@ -2119,12 +2120,12 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="210"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>Existen muchos datos en %1, </translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="211"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>lo que puede tardar mucho tiempo en respaldarse.</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="212"/>
@@ -2144,7 +2145,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="226"/>
         <source>Not enough space to back up data on %1, please delete the logical volume first</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay espacio suficiente para respaldar los datos en %1; elimine primero el volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="227"/>
@@ -2154,7 +2155,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="254"/>
         <source>Failed to delete the physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo eliminar el volumen físico</translation>
     </message>
 </context>
 <context>
@@ -2167,7 +2168,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="51"/>
         <source>New capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nueva capacidad:</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="74"/>
@@ -2183,7 +2184,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="94"/>
         <source>It will resize the logical volume space</source>
-        <translation type="unfinished"></translation>
+        <translation>Redimensionará el espacio del volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="100"/>
@@ -2204,12 +2205,12 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/resizedialog.cpp" line="190"/>
         <location filename="../widgets/resizedialog.cpp" line="299"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>No más que la capacidad máxima, por favor</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
         <source>The file system does not support shrinking space</source>
-        <translation type="unfinished"></translation>
+        <translation>El sistema de archivos no admite reducir el espacio</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
@@ -2224,32 +2225,32 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/resizedialog.cpp" line="220"/>
         <location filename="../widgets/resizedialog.cpp" line="281"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>No menos que la capacidad usada, por favor</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
         <source>To prevent data loss, back up data before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Para evitar la pérdida de datos, haga una copia de seguridad antes de reducir</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmóntelo antes de reducir su espacio</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
         <source>The current device has been mounted and will be unmounted automatically. Please back up data in it to prevent data loss</source>
-        <translation type="unfinished"></translation>
+        <translation>El dispositivo actual está montado y se desmontará automáticamente. Haga una copia de seguridad de sus datos para evitar pérdidas</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="326"/>
         <source>To prevent data loss, back up data in the logical volume before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Para evitar la pérdida de datos, haga una copia de seguridad de los datos del volumen lógico antes de reducirlo</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="362"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>El sistema de archivos no admite ajustar el espacio</translation>
     </message>
 </context>
 <context>
@@ -2258,7 +2259,7 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Disponible:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2307,23 +2308,23 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="42"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar grupo de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="46"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="50"/>
         <source>Delete physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar volumen físico</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="54"/>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Crear volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="200"/>
@@ -2333,7 +2334,7 @@ por favor, tómelo con cuidado</translation>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede montar el dispositivo: no se encontró ningún sistema de archivos o el sistema de archivos no es compatible</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2351,25 +2352,25 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/titlewidget.cpp" line="346"/>
         <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>El sistema de archivos no admite ajustar el espacio</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Los discos se formatearán si crea un volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="390"/>
         <location filename="../widgets/titlewidget.cpp" line="424"/>
         <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmonte %1 primero</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="402"/>
         <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Los datos no se podrán recuperar si se eliminan; confirme antes de continuar</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="403"/>
@@ -2387,17 +2388,18 @@ por favor, tómelo con cuidado</translation>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>Para garantizar el uso normal de la copia de seguridad y restauración del sistema, 
+rootA y rootB deben redimensionarse al mismo valor</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>The disks will be formatted if you create a volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Los discos se formatearán si crea un grupo de volúmenes</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="490"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmonte primero todos los volúmenes lógicos en %1</translation>
     </message>
 </context>
 <context>
@@ -2417,7 +2419,7 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="41"/>
         <source>Make sure there are no programs running on the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Asegúrese de que no haya programas en ejecución en el volumen lógico</translation>
     </message>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="47"/>
@@ -2435,12 +2437,12 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="32"/>
         <source>Unmounting system disk may result in system crash</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmontar el disco del sistema puede provocar un fallo del sistema</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="38"/>
         <source>I will take the risks that may arise</source>
-        <translation type="unfinished"></translation>
+        <translation>Asumiré los riesgos que puedan surgir</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="57"/>

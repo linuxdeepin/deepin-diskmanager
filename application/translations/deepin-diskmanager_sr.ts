@@ -6,17 +6,17 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="34"/>
         <source>Creating logical volumes on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje logičkih volumena na %1</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="36"/>
         <source>Click %1 to create a logical volume. </source>
-        <translation type="unfinished"></translation>
+        <translation>Kliknite %1 da biste kreirali logički volumen. </translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="103"/>
         <source>VG Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o VG</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="117"/>
@@ -27,14 +27,14 @@
         <location filename="../widgets/createlvwidget.cpp" line="127"/>
         <location filename="../widgets/createlvwidget.cpp" line="292"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv LV:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="136"/>
         <location filename="../widgets/createlvwidget.cpp" line="140"/>
         <location filename="../widgets/createlvwidget.cpp" line="984"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv VG:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="148"/>
@@ -42,7 +42,7 @@
         <location filename="../widgets/createlvwidget.cpp" line="357"/>
         <location filename="../widgets/createlvwidget.cpp" line="985"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem datoteka LV:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="221"/>
@@ -65,22 +65,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="259"/>
         <source>LV Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o LV</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="271"/>
         <source>Create LV:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiraj LV:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="282"/>
         <source>Delete last logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši poslednji logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="322"/>
         <source>LV capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapacitet LV:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="504"/>
@@ -101,22 +101,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="697"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite standardni algoritam aes-xts-plain64 za šifrovanje diska. Trebalo bi da ga dešifrujete pre ponovnog montiranja.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="703"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite državni kriptografski algoritam sm4-xts-plain za šifrovanje diska. Trebalo bi da ga dešifrujete pre ponovnog montiranja. Operativni sistemi koji ne podržavaju državni kriptografski algoritam neće moći da dešifruju disk.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Za šifrovanje volumena on mora biti veći od 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste izbegli gubljenje lozinke, napravite rezervnu kopiju lozinke i pravilno je čuvajte!</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -158,7 +158,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="54"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiraj grupu volumena</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="64"/>
@@ -168,7 +168,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="88"/>
         <source>Select disks or partitions to create a volume group and set its capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Izaberite diskove ili particije za kreiranje grupe volumena i podesite njen kapacitet</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="93"/>
@@ -184,22 +184,22 @@
         <location filename="../widgets/createvgwidget.cpp" line="1885"/>
         <location filename="../widgets/createvgwidget.cpp" line="1948"/>
         <source>Capacity selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Izabrani kapacitet: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="98"/>
         <source>The selected disks will be converted to dynamic disks, and you will not be able to start installed operating systems from the disks.</source>
-        <translation type="unfinished"></translation>
+        <translation>Izabrani diskovi će biti pretvoreni u dinamičke diskove i nećete moći da pokrenete instalirane operativne sisteme sa tih diskova.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="148"/>
         <source>No partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema dostupnih particija</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="219"/>
         <source>No disks or partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema dostupnih diskova ili particija</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="253"/>
@@ -211,32 +211,32 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="256"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>Следеће</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="281"/>
         <source>Selected disks/partitions</source>
-        <translation type="unfinished"></translation>
+        <translation>Izabrani diskovi/particije</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="318"/>
         <source>Set VG capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Podesi kapacitet VG</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="323"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatski prilagođeno na celobrojne višekratnike od 4 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="411"/>
         <source>Choose one disk or partition at least</source>
-        <translation type="unfinished"></translation>
+        <translation>Izaberite najmanje jedan disk ili particiju</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="448"/>
         <source>Previous</source>
-        <translation type="unfinished"></translation>
+        <translation>Претходно</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="451"/>
@@ -247,53 +247,53 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="564"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>Promena veličine prostora...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="566"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="618"/>
         <source>Selected disks and partitions:</source>
-        <translation type="unfinished"></translation>
+        <translation>Izabrani diskovi i particije:</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="661"/>
         <location filename="../widgets/createvgwidget.cpp" line="663"/>
         <source>VG capacity: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapacitet VG: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="668"/>
         <source>VG name: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv VG: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="769"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne manje od iskorišćenog kapaciteta</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="774"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne više od maksimalnog kapaciteta</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>Na %1 postoji mnogo podataka, </translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="793"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>za šta može biti potrebno mnogo vremena da se napravi rezervna kopija.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="794"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Da li želite da nastavite?</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="795"/>
@@ -310,7 +310,8 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodavanje diska/particije u logičku grupu volumena 
+će ga formatirati i ukloniti njegovu lozinku.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -322,28 +323,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1904"/>
         <source>Not enough space to back up data on %1, please clear disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema dovoljno prostora za pravljenje rezervne kopije podataka na %1, oslobodite prostor na disku</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2069"/>
         <source>Existing volume group, creation failed. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupa volumena već postoji, kreiranje nije uspelo. Pokušajte ponovo nakon restarta.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2073"/>
         <source>Failed to create a physical volume. Please refresh Disk Utility and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo kreiranje fizičkog volumena. Osvežite Disk Utility i pokušajte ponovo.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2077"/>
         <source>Device input/output error. Please try again after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Greška ulaza/izlaza uređaja. Pokušajte ponovo nakon restarta.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2130"/>
         <location filename="../widgets/createvgwidget.cpp" line="2137"/>
         <source>Refreshing the page to reload disks</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvežavanje stranice za ponovno učitavanje diskova</translation>
     </message>
 </context>
 <context>
@@ -384,131 +385,131 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="189"/>
         <source>Refreshing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvežavanje podataka...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="208"/>
         <source>Initializing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicijalizacija podataka...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="256"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="677"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="768"/>
         <source>Mounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Montiranje %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="263"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="684"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="775"/>
         <source>Unmounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Demontiranje %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="302"/>
         <source>Resizing %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Promena veličine %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="309"/>
         <source>Creating a new partition...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje nove particije...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="468"/>
         <source>Deleting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Brisanje %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="520"/>
         <source>Creating a partition table of %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje tabele particija za %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="522"/>
         <source>Replacing the partition table of %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Zamena tabele particija za %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="644"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="651"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="658"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Брисање...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="670"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>Promena veličine prostora...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES enkripcija</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 enkripcija</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo šifrovanje %1, pokušajte ponovo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo dešifrovanje %1, pokušajte ponovo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nije uspeo da zatvori kripto mapu</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo kreiranje particija, pokušajte ponovo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo kreiranje sistema datoteka %1, pokušajte ponovo!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo slanje zahteva kernelu</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>Greška parametra DBUS</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo montiranje %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nije uspeo da kreira fascikle za montiranje</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nije uspeo da promeni vlasnika fascikli za montiranje</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
@@ -518,7 +519,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo kreiranje logičkog volumena, pokušajte ponovo!</translation>
     </message>
 </context>
 <context>
@@ -526,22 +527,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="39"/>
         <source>Enter the password to decrypt the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite lozinku za dešifrovanje diska</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="51"/>
         <source>Enter the password to decrypt the volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite lozinku za dešifrovanje grupe volumena</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="66"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite lozinku </translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="71"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Подсетник лозинке</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="119"/>
@@ -553,42 +554,42 @@ will format it and remove its password.</source>
         <location filename="../widgets/decryptdialog.cpp" line="124"/>
         <source>Decrypt</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Dešifruj</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="291"/>
         <source>Decrypting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Dešifrovanje...</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="190"/>
         <source>Please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokušajte ponovo za %1 minuta</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="271"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Lozinka ne može biti prazna</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="309"/>
         <source>Decryption failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Dešifrovanje nije uspelo</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="325"/>
         <source>Password locked, please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Lozinka je zaključana, pokušajte ponovo za %1 minuta</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="327"/>
         <source>Wrong password, %1 chances left</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogrešna lozinka, preostalo je još %1 pokušaja</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="329"/>
         <source>Wrong password, only one chance left</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogrešna lozinka, preostao je samo jedan pokušaj</translation>
     </message>
 </context>
 <context>
@@ -631,18 +632,18 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="211"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši grupu volumena</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="217"/>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiraj logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="242"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
@@ -652,7 +653,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Provera zdravlja ne podržava ovu vrstu uređaja.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
@@ -775,22 +776,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="487"/>
         <source>Failed to find the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen disk</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="491"/>
         <source>Failed to get the partition info</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće dobiti informacije o particiji</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="495"/>
         <source>Failed to delete the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo brisanje particije</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="499"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo slanje zahteva kernelu</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="506"/>
@@ -830,54 +831,54 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="563"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Prvo demontirajte sve logičke volumene u %1</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="575"/>
         <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Podaci se ne mogu oporaviti nakon brisanja, potvrdite pre nastavka</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Diskovi će biti formatirani ako kreirate logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Prvo demontirajte %1</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupa logičkih volumena je zauzeta i ne može se obrisati. Pokušajte ponovo nakon restarta.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="662"/>
         <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Logički volumen je zauzet i ne može se obrisati. Pokušajte ponovo nakon restarta.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="667"/>
         <source>Failed to delete the logical volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo brisanje grupe logičkih volumena</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="704"/>
         <source>Failed to delete the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo brisanje logičkog volumena</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="811"/>
         <source>Volume Groups</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupe volumena</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="865"/>
         <source>Disks</source>
-        <translation type="unfinished"></translation>
+        <translation>Дискови</translation>
     </message>
 </context>
 <context>
@@ -919,7 +920,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Prolazi</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
@@ -1264,12 +1265,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1396,12 +1397,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="80"/>
         <source>Wipe %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši %1</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="81"/>
         <source>It will erase all data on this disk, which will not be recovered</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovo će izbrisati sve podatke na ovom disku, koji se neće moći oporaviti</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="89"/>
@@ -1421,55 +1422,55 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES enkripcija</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 enkripcija</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="149"/>
         <source>Security:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bezbednost:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="162"/>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Fast</source>
-        <translation type="unfinished"></translation>
+        <translation>Брзо</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="162"/>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Secure</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Напредно</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="177"/>
         <location filename="../widgets/formatedialog.cpp" line="466"/>
         <source>It only deletes the partition info without erasing the files on the disk. Disk recovery tools may recover the files at a certain probability.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovo briše samo informacije o particijama bez brisanja fajlova na disku. Alati za oporavak diska mogu oporaviti fajlove sa određenom verovatnoćom.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="183"/>
         <source>Wiping method:</source>
-        <translation type="unfinished"></translation>
+        <translation>Metod brisanja:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>DoD 5220.22-M, 7 passes</source>
-        <translation type="unfinished"></translation>
+        <translation>DoD 5220.22-M, 7 prolaza</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>Gutmann, 35 passes</source>
-        <translation type="unfinished"></translation>
+        <translation>Gutmann, 35 prolaza</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="252"/>
@@ -1481,43 +1482,43 @@ will format it and remove its password.</source>
         <location filename="../widgets/formatedialog.cpp" line="256"/>
         <source>Wipe</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Obriši</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="304"/>
         <source>Failed to find the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen disk</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="307"/>
         <source>The action cannot be undone, please proceed with caution</source>
-        <translation type="unfinished"></translation>
+        <translation>Radnja se ne može poništiti, postupajte oprezno</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="309"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv LV:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="313"/>
         <source>LV name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv LV</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="315"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem datoteka LV:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="317"/>
         <location filename="../widgets/formatedialog.cpp" line="516"/>
         <source>You may be able to recover files after the wipe.</source>
-        <translation type="unfinished"></translation>
+        <translation>Možda ćete moći da oporavite fajlove nakon brisanja.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="320"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo slanje zahteva kernelu</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="368"/>
@@ -1530,32 +1531,32 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite standardni algoritam aes-xts-plain64 za šifrovanje diska. Trebalo bi da ga dešifrujete pre ponovnog montiranja.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite državni kriptografski algoritam sm4-xts-plain za šifrovanje diska. Trebalo bi da ga dešifrujete pre ponovnog montiranja. Operativni sistemi koji ne podržavaju državni kriptografski algoritam neće moći da dešifruju disk.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
         <source>It is a one-time secure wipe that complies with NIST 800-88 and writes 0, 1, and random data to the entire disk once. You will not be able to recover files, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovo je jednokratno bezbedno brisanje koje je u skladu sa NIST 800-88 i jednom upisuje 0, 1 i slučajne podatke na ceo disk. Fajlovi se neće moći oporaviti, a proces će biti spor.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="496"/>
         <source>It writes 0, 1, and random data to the entire disk several times. You can set the number of times to erase disks and overwrite data, but the process will be very slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovo više puta upisuje 0, 1 i slučajne podatke na ceo disk. Možete podesiti broj puta za brisanje diska i prepisivanje podataka, ali proces će biti veoma spor.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nećete moći da oporavite fajlove nakon brisanja, a proces će biti spor.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste izbegli gubljenje lozinke, napravite rezervnu kopiju lozinke i pravilno je čuvajte!</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1566,17 +1567,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="679"/>
         <source>Wiping %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Brisanje %1</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="707"/>
         <source>&quot;%1&quot; wiped</source>
-        <translation type="unfinished"></translation>
+        <translation>"%1" je obrisan</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="714"/>
         <source>Failed to wipe %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo brisanje %1</translation>
     </message>
 </context>
 <context>
@@ -1623,12 +1624,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="302"/>
         <source>Path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Путања:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="303"/>
         <source>Disk type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip diska:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="304"/>
@@ -1638,39 +1639,39 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
         <source>LV count:</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj LV:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="490"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv VG:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="495"/>
         <location filename="../widgets/infoshowwidget.cpp" line="498"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupa volumena</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="568"/>
         <source>Volume name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv volumena:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="573"/>
         <location filename="../widgets/infoshowwidget.cpp" line="576"/>
         <source>Logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Logički volumen</translation>
     </message>
 </context>
 <context>
@@ -1691,12 +1692,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="160"/>
         <source>%1 partition table</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tabela particija</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="179"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupa volumena</translation>
     </message>
 </context>
 <context>
@@ -1730,13 +1731,13 @@ will format it and remove its password.</source>
         <location filename="../widgets/mountdialog.cpp" line="71"/>
         <location filename="../widgets/mountdialog.cpp" line="75"/>
         <source>Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>Izaberite /mnt ili /media ili njihove poddirektorijume.</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="79"/>
         <location filename="../widgets/mountdialog.cpp" line="80"/>
         <source>The mount point is illegal. Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tačka montiranja je nelegalna. Izaberite /mnt ili /media ili njihove poddirektorijume.</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="90"/>
@@ -1763,7 +1764,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="282"/>
         <source>Mounting failed: The selected mount point is not empty. Please select another one!</source>
-        <translation type="unfinished"></translation>
+        <translation>Montiranje nije uspelo: izabrana tačka montiranja nije prazna. Izaberite drugu!</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="283"/>
@@ -1850,7 +1851,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="39"/>
         <source>Click %1 to increase the number of partitions. Click on each partition to change its name and file system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kliknite %1 da biste povećali broj particija. Kliknite na svaku particiju da biste promenili njeno ime i sistem datoteka.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="106"/>
@@ -1952,12 +1953,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite standardni algoritam aes-xts-plain64 za šifrovanje diska. Ako je šifrovan, trebalo bi da ga dešifrujete pre montiranja.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristite državni kriptografski algoritam sm4-xts-plain za šifrovanje diska. Ako je šifrovan, trebalo bi da ga dešifrujete pre montiranja. Operativni sistemi koji ne podržavaju državni kriptografski algoritam neće moći da dešifruju disk.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1967,17 +1968,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="862"/>
         <source>To encrypt a partition, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Za šifrovanje particije ona mora biti veća od 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Podesite lozinku za šifrovanje nove particije</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste izbegli gubljenje lozinke, napravite rezervnu kopiju lozinke i pravilno je čuvajte!</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -1997,47 +1998,47 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="53"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="155"/>
         <source>Set a password to encrypt %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Podesite lozinku za šifrovanje %1</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>Lozinka se ne može resetovati ili povratiti onlajn</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Лозинка</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="64"/>
         <source>Repeat password</source>
-        <translation type="unfinished"></translation>
+        <translation>Понови лозинку</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="69"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Подсетник лозинке</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="73"/>
         <source>(Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Preporučeno)</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="83"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite lozinku </translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="89"/>
         <source>Enter the password again</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovo unesite lozinku</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="95"/>
         <source>Enter a password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite nagoveštaj lozinke</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="137"/>
@@ -2056,22 +2057,22 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="196"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="230"/>
         <source>The password exceeds the maximum length</source>
-        <translation type="unfinished"></translation>
+        <translation>Lozinka prelazi maksimalnu dužinu</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="223"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Lozinka ne može biti prazna</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="237"/>
         <source>Passwords do not match</source>
-        <translation type="unfinished"></translation>
+        <translation>Лозинке се не подударају</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="244"/>
         <source>The password hint should differ from the password</source>
-        <translation type="unfinished"></translation>
+        <translation>Nagoveštaj lozinke treba da se razlikuje od lozinke</translation>
     </message>
 </context>
 <context>
@@ -2092,12 +2093,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="52"/>
         <source>Are you sure you want to delete the physical volume?</source>
-        <translation type="unfinished"></translation>
+        <translation>Da li ste sigurni da želite da obrišete fizički volumen?</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="58"/>
         <source>To prevent data loss, back up data in the physical volume before deleting it</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste sprečili gubitak podataka, napravite rezervnu kopiju podataka u fizičkom volumenu pre brisanja</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="65"/>
@@ -2114,22 +2115,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="103"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Брисање...</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="210"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>Na %1 postoji mnogo podataka, </translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="211"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>za šta može biti potrebno mnogo vremena da se napravi rezervna kopija.</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="212"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Da li želite da nastavite?</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="213"/>
@@ -2144,7 +2145,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="226"/>
         <source>Not enough space to back up data on %1, please delete the logical volume first</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema dovoljno prostora za pravljenje rezervne kopije podataka na %1, prvo obrišite logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="227"/>
@@ -2154,7 +2155,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="254"/>
         <source>Failed to delete the physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspelo brisanje fizičkog volumena</translation>
     </message>
 </context>
 <context>
@@ -2167,12 +2168,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="51"/>
         <source>New capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Novi kapacitet:</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="74"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatski prilagođeno na celobrojne višekratnike od 4 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="87"/>
@@ -2183,7 +2184,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="94"/>
         <source>It will resize the logical volume space</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovo će promeniti veličinu prostora logičkog volumena</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="100"/>
@@ -2204,12 +2205,12 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="190"/>
         <location filename="../widgets/resizedialog.cpp" line="299"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne više od maksimalnog kapaciteta</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
         <source>The file system does not support shrinking space</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem datoteka ne podržava smanjenje prostora</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
@@ -2224,32 +2225,32 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="220"/>
         <location filename="../widgets/resizedialog.cpp" line="281"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne manje od iskorišćenog kapaciteta</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
         <source>To prevent data loss, back up data before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste sprečili gubitak podataka, napravite rezervnu kopiju pre smanjenja</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>Demontirajte ga pre smanjenja prostora</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
         <source>The current device has been mounted and will be unmounted automatically. Please back up data in it to prevent data loss</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutni uređaj je montiran i biće automatski demontiran. Napravite rezervnu kopiju podataka u njemu da biste sprečili gubitak podataka</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="326"/>
         <source>To prevent data loss, back up data in the logical volume before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste sprečili gubitak podataka, napravite rezervnu kopiju podataka u logičkom volumenu pre smanjenja</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="362"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem datoteka ne podržava prilagođavanje prostora</translation>
     </message>
 </context>
 <context>
@@ -2258,7 +2259,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Доступно:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2279,7 +2280,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="34"/>
         <source>Wipe</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="35"/>
@@ -2302,28 +2303,28 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="38"/>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiraj grupu volumena</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="42"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši grupu volumena</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="46"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="50"/>
         <source>Delete physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriši fizički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="54"/>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiraj logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="200"/>
@@ -2333,7 +2334,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće montirati uređaj: nije pronađen sistem datoteka ili sistem datoteka nije podržan</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2351,25 +2352,25 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="346"/>
         <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem datoteka ne podržava prilagođavanje prostora</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Diskovi će biti formatirani ako kreirate logički volumen</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="390"/>
         <location filename="../widgets/titlewidget.cpp" line="424"/>
         <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Prvo demontirajte %1</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="402"/>
         <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Podaci se ne mogu oporaviti nakon brisanja, potvrdite pre nastavka</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="403"/>
@@ -2387,17 +2388,18 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>Za pravilnu upotrebu sistemske rezervne kopije i vraćanja, 
+rootA i rootB treba promeniti na istu vrednost</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>The disks will be formatted if you create a volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Diskovi će biti formatirani ako kreirate grupu volumena</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="490"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>Prvo demontirajte sve logičke volumene u %1</translation>
     </message>
 </context>
 <context>
@@ -2417,7 +2419,7 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="41"/>
         <source>Make sure there are no programs running on the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Uverite se da nijedan program ne radi na logičkom volumenu</translation>
     </message>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="47"/>
@@ -2435,12 +2437,12 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="32"/>
         <source>Unmounting system disk may result in system crash</source>
-        <translation type="unfinished"></translation>
+        <translation>Demontiranje sistemskog diska može dovesti do kvara sistema</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="38"/>
         <source>I will take the risks that may arise</source>
-        <translation type="unfinished"></translation>
+        <translation>Preuzimam rizike koji mogu nastati</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="57"/>

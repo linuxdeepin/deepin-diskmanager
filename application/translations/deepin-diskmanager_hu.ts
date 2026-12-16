@@ -283,7 +283,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
         <source>A lot of data exists on %1, </source>
-        <translation>Nagyon sok adat létezik a % 1 helyen, </translation>
+        <translation>Nagyon sok adat létezik a %1 helyen, </translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="793"/>
@@ -429,7 +429,7 @@ formázza azt és eltávolítja a jelszavát.</translation>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="522"/>
         <source>Replacing the partition table of %1 ...</source>
-        <translation>% 1 partíciós táblájának cseréje...</translation>
+        <translation>%1 partíciós táblájának cseréje...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="644"/>
@@ -2120,7 +2120,7 @@ kérjük legyen óvatos</translation>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="210"/>
         <source>A lot of data exists on %1, </source>
-        <translation>Nagyon sok adat létezik a(z) % 1 helyen, </translation>
+        <translation>Nagyon sok adat létezik a(z) %1 helyen, </translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="211"/>
@@ -2259,7 +2259,7 @@ kérjük legyen óvatos</translation>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Elérhető:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>

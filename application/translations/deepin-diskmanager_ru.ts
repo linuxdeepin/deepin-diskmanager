@@ -11,7 +11,7 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="36"/>
         <source>Click %1 to create a logical volume. </source>
-        <translation type="unfinished"></translation>
+        <translation>Нажмите %1, чтобы создать логический том. </translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="103"/>
@@ -111,12 +111,12 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы зашифровать том, он должен быть больше 100 МБ</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы избежать потери пароля, пожалуйста, сохраните его и храните правильно!</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -168,7 +168,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="88"/>
         <source>Select disks or partitions to create a volume group and set its capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите диски или разделы для создания группы томов и установки её ёмкости</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="93"/>
@@ -184,12 +184,12 @@
         <location filename="../widgets/createvgwidget.cpp" line="1885"/>
         <location filename="../widgets/createvgwidget.cpp" line="1948"/>
         <source>Capacity selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбранная ёмкость: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="98"/>
         <source>The selected disks will be converted to dynamic disks, and you will not be able to start installed operating systems from the disks.</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбранные диски будут преобразованы в динамические диски, и вы не сможете запускать установленные операционные системы с этих дисков.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="148"/>
@@ -221,17 +221,17 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="318"/>
         <source>Set VG capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Установить ёмкость VG</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="323"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Автоматически скорректировано до целых кратных 4 МиБ</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="411"/>
         <source>Choose one disk or partition at least</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите хотя бы один диск или раздел</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="448"/>
@@ -247,7 +247,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="564"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменение размера пространства...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="566"/>
@@ -257,7 +257,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="618"/>
         <source>Selected disks and partitions:</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбранные диски и разделы:</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="661"/>
@@ -310,7 +310,8 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавление диска/раздела в группу томов 
+будет форматировать его и удалить пароль.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -322,28 +323,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1904"/>
         <source>Not enough space to back up data on %1, please clear disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>Недостаточно места для резервного копирования данных на %1, пожалуйста, освободите место на диске</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2069"/>
         <source>Existing volume group, creation failed. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Группа томов уже существует, создание завершилось неудачно. Пожалуйста, попробуйте снова после перезагрузки.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2073"/>
         <source>Failed to create a physical volume. Please refresh Disk Utility and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось создать физический том. Пожалуйста, обновите Disk Utility и попробуйте снова.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2077"/>
         <source>Device input/output error. Please try again after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка ввода/вывода устройства. Пожалуйста, попробуйте снова после перезагрузки.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2130"/>
         <location filename="../widgets/createvgwidget.cpp" line="2137"/>
         <source>Refreshing the page to reload disks</source>
-        <translation type="unfinished"></translation>
+        <translation>Обновление страницы для перезагрузки дисков</translation>
     </message>
 </context>
 <context>
@@ -384,26 +385,26 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="189"/>
         <source>Refreshing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>Обновление данных...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="208"/>
         <source>Initializing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>Инициализация данных...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="256"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="677"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="768"/>
         <source>Mounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Монтирование %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="263"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="684"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="775"/>
         <source>Unmounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Демонтирование %1 ...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="302"/>
@@ -444,7 +445,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="670"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменение размера пространства...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
@@ -461,28 +462,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось расшифровать %1, пожалуйста, попробуйте снова!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 не удалось закрыть криптографическую карту'</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось закрыть крипто-сопоставление %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось создать разделы, попробуйте еще раз!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось создать файловую систему %1, попробуйте еще раз!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
@@ -493,22 +494,22 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка параметра DBUS</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 не удалось создать папки монтирования'</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 не удалось создать папки монтирования</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 не удалось изменить владельца папок монтирования</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
@@ -518,7 +519,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось создать логический том, попробуйте снова!</translation>
     </message>
 </context>
 <context>
@@ -652,7 +653,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверка состояния не поддерживает этот тип устройства.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
@@ -836,12 +837,12 @@ will format it and remove its password.</source>
         <location filename="../widgets/devicelistwidget.cpp" line="575"/>
         <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Данные не могут быть восстановлены при удалении, пожалуйста, подтвердите перед продолжением</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Диски будут сформатированы, если вы создадите логический том</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="616"/>
@@ -851,13 +852,13 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Группа логических томов занята и не может быть удалена. Пожалуйста, попробуйте снова после перезагрузки.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="662"/>
         <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Логический том занят и не может быть удален. Пожалуйста, попробуйте снова после перезагрузки.</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="667"/>
@@ -1264,12 +1265,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1454,7 +1455,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/formatedialog.cpp" line="177"/>
         <location filename="../widgets/formatedialog.cpp" line="466"/>
         <source>It only deletes the partition info without erasing the files on the disk. Disk recovery tools may recover the files at a certain probability.</source>
-        <translation type="unfinished"></translation>
+        <translation>Оно удаляет только информацию о разделе, не стирая файлы на диске. Инструменты восстановления дисков могут восстановить файлы с определенной вероятностью.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="183"/>
@@ -1540,22 +1541,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
         <source>It is a one-time secure wipe that complies with NIST 800-88 and writes 0, 1, and random data to the entire disk once. You will not be able to recover files, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>Это однократное безопасное стирание, соответствующее стандарту NIST 800-88, и запись данных 0, 1 и случайных на весь диск один раз. Вы не сможете восстановить файлы, и процесс будет медленным.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="496"/>
         <source>It writes 0, 1, and random data to the entire disk several times. You can set the number of times to erase disks and overwrite data, but the process will be very slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>Оно записывает данные 0, 1 и случайные на весь диск несколько раз. Вы можете установить количество раз для стирания дисков и перезаписи данных, но процесс будет очень медленным.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>После стирания вы не сможете восстановить файлы, и процесс будет медленным.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы избежать потери пароля, пожалуйста, сохраните его и храните правильно!</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1623,12 +1624,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="302"/>
         <source>Path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Путь:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="303"/>
         <source>Disk type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Тип диска:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="304"/>
@@ -1638,17 +1639,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
         <source>LV count:</source>
-        <translation type="unfinished"></translation>
+        <translation>Количество LV:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="490"/>
@@ -1730,13 +1731,13 @@ will format it and remove its password.</source>
         <location filename="../widgets/mountdialog.cpp" line="71"/>
         <location filename="../widgets/mountdialog.cpp" line="75"/>
         <source>Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>Пожалуйста, выберите /mnt или /media, или его подкаталоги.</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="79"/>
         <location filename="../widgets/mountdialog.cpp" line="80"/>
         <source>The mount point is illegal. Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>Точка монтирования недопустима. Пожалуйста, выберите /mnt или /media, или его подкаталоги.</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="90"/>
@@ -1763,7 +1764,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="282"/>
         <source>Mounting failed: The selected mount point is not empty. Please select another one!</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка монтирования: выбранная точка монтирования не пуста. Пожалуйста, выберите другую!</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="283"/>
@@ -1850,7 +1851,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="39"/>
         <source>Click %1 to increase the number of partitions. Click on each partition to change its name and file system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Нажмите %1, чтобы увеличить количество разделов. Нажмите на каждый раздел, чтобы изменить его имя и файловую систему.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="106"/>
@@ -1952,12 +1953,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Используйте стандартный алгоритм шифрования aes-xts-plain64 для шифрования диска. Если он зашифрован, вы должны расшифровать его перед монтированием.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Используйте алгоритм шифрования sm4-xts-plain для шифрования диска. Если он зашифрован, вы должны расшифровать его перед монтированием. Операционные системы, которые не поддерживают алгоритм шифрования, не смогут расшифровать диск.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1972,12 +1973,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Установите пароль для шифрования нового раздела</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы избежать потери пароля, пожалуйста, сохраните его и храните правильно!</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -2002,7 +2003,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>Пароль не может быть сброшен или восстановлен онлайн</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
@@ -2097,7 +2098,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="58"/>
         <source>To prevent data loss, back up data in the physical volume before deleting it</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы предотвратить потерю данных, выполните резервное копирование данных в физическом объеме перед удалением</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="65"/>
@@ -2144,7 +2145,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="226"/>
         <source>Not enough space to back up data on %1, please delete the logical volume first</source>
-        <translation type="unfinished"></translation>
+        <translation>Недостаточно места для резервного копирования данных на %1, пожалуйста, удалите логический том сначала</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="227"/>
@@ -2172,7 +2173,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="74"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Автоматически скорректировано до целых кратных 4 МиБ</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="87"/>
@@ -2183,7 +2184,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="94"/>
         <source>It will resize the logical volume space</source>
-        <translation type="unfinished"></translation>
+        <translation>Оно изменит объем пространства логического тома</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="100"/>
@@ -2229,27 +2230,27 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
         <source>To prevent data loss, back up data before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы избежать потери данных, сделайте резервную копию данных перед сжатием</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>Смонтируйте его перед сжатием его пространства</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
         <source>The current device has been mounted and will be unmounted automatically. Please back up data in it to prevent data loss</source>
-        <translation type="unfinished"></translation>
+        <translation>Текущее устройство смонтировано и будет автоматически размонтировано. Пожалуйста, сделайте резервную копию данных на нем, чтобы избежать потери данных</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="326"/>
         <source>To prevent data loss, back up data in the logical volume before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы избежать потери данных, сделайте резервную копию данных в логическом объеме перед сжатием</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="362"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>Файловая система не поддерживает изменение пространства</translation>
     </message>
 </context>
 <context>
@@ -2258,7 +2259,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Доступно:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2333,7 +2334,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно смонтировать устройство: файловая система не найдена, или она не поддерживается</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2351,12 +2352,12 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="346"/>
         <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>Файловая система не поддерживает изменение пространства</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Диски будут сформатированы, если вы создадите логический том</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="390"/>
@@ -2369,7 +2370,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="402"/>
         <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Данные не могут быть восстановлены при удалении, пожалуйста, подтвердите перед продолжением</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="403"/>
@@ -2387,7 +2388,8 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>Чтобы обеспечить нормальное использование системного резервного копирования и восстановления, 
+rootA и rootB должны быть изменены до одинакового значения</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
@@ -2417,7 +2419,7 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="41"/>
         <source>Make sure there are no programs running on the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Убедитесь, что на логическом объеме не запущены программы</translation>
     </message>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="47"/>
@@ -2435,12 +2437,12 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="32"/>
         <source>Unmounting system disk may result in system crash</source>
-        <translation type="unfinished"></translation>
+        <translation>Размонтирование системного диска может привести к сбоям в системе</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="38"/>
         <source>I will take the risks that may arise</source>
-        <translation type="unfinished"></translation>
+        <translation>Я принимаю риски, которые могут возникнуть</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="57"/>

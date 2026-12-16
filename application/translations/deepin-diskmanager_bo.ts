@@ -6,17 +6,17 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="34"/>
         <source>Creating logical volumes on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ལ་མཐུན་རྩིས་ཚད་གཞི་བཟོ་བཞིན་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="36"/>
         <source>Click %1 to create a logical volume. </source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བཟོ་བར་ %1 མནན་རོགས། </translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="103"/>
         <source>VG Information</source>
-        <translation type="unfinished"></translation>
+        <translation>VG གནས་ཚུལ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="117"/>
@@ -27,14 +27,14 @@
         <location filename="../widgets/createlvwidget.cpp" line="127"/>
         <location filename="../widgets/createlvwidget.cpp" line="292"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="136"/>
         <location filename="../widgets/createlvwidget.cpp" line="140"/>
         <location filename="../widgets/createlvwidget.cpp" line="984"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>VG མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="148"/>
@@ -42,7 +42,7 @@
         <location filename="../widgets/createlvwidget.cpp" line="357"/>
         <location filename="../widgets/createlvwidget.cpp" line="985"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV ཡིག་ཆ་མ་ལག</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="221"/>
@@ -65,22 +65,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="259"/>
         <source>LV Information</source>
-        <translation type="unfinished"></translation>
+        <translation>LV གནས་ཚུལ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="271"/>
         <source>Create LV:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV གསར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="282"/>
         <source>Delete last logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་མཐའ་མ་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="322"/>
         <source>LV capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV ཚད།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="504"/>
@@ -101,22 +101,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="697"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 ཚད་ལྡན་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། བསྐྱར་དུ་འཛུལ་སྒྲིག་བྱེད་སྔོན་གསང་བ་གྲོལ་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="703"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། བསྐྱར་དུ་འཛུལ་སྒྲིག་བྱེད་སྔོན་གསང་བ་གྲོལ་དགོས། རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་ལ་རྒྱབ་སྐྱོར་མེད་པའི་མ་ལག་གིས་དཀྱིལ་སྡེའི་གསང་བ་གྲོལ་མི་ཐུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཚད་གསང་སྦས་བྱེད་པར་ 100 MiB ལས་ཆེ་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་བོར་བ་སྤོང་བའི་ཆེད་དུ། གསང་ཨང་རྒྱབ་ཉར་བྱས་ཏེ་ཚུལ་བཞིན་ཉར་ཚགས་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -158,7 +158,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="54"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་གསར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="64"/>
@@ -168,7 +168,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="88"/>
         <source>Select disks or partitions to create a volume group and set its capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་བཟོ་བར་དཀྱིལ་སྡེ་སམ་དབྱེ་ཁུལ་འདེམས་ཏེ་དེའི་ཚད་སྒྲིག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="93"/>
@@ -184,22 +184,22 @@
         <location filename="../widgets/createvgwidget.cpp" line="1885"/>
         <location filename="../widgets/createvgwidget.cpp" line="1948"/>
         <source>Capacity selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>འདེམས་ཟིན་པའི་ཚད། %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="98"/>
         <source>The selected disks will be converted to dynamic disks, and you will not be able to start installed operating systems from the disks.</source>
-        <translation type="unfinished"></translation>
+        <translation>འདེམས་ཟིན་པའི་དཀྱིལ་སྡེ་དེ་དག་འགུལ་རྩིས་དཀྱིལ་སྡེར་བསྒྱུར་རྒྱུ་ཡིན་ལ། དཀྱིལ་སྡེ་དེ་དག་ནས་བཀོད་ཟིན་པའི་མ་ལག་བཀོལ་སྤྱོད་འགོ་འཛུགས་མི་ཐུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="148"/>
         <source>No partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཁུལ་མེད།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="219"/>
         <source>No disks or partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>དཀྱིལ་སྡེ་དང་དབྱེ་ཁུལ་མེད།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="253"/>
@@ -211,32 +211,32 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="256"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>རྗེས་མ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="281"/>
         <source>Selected disks/partitions</source>
-        <translation type="unfinished"></translation>
+        <translation>འདེམས་ཟིན་པའི་དཀྱིལ་སྡེ་/དབྱེ་ཁུལ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="318"/>
         <source>Set VG capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>VG ཚད་སྒྲིག་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="323"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>རང་འགུལ་གྱིས་ 4 MiB གི་གྲངས་ཆ་ཆ་ཚང་ལ་སྒྲིག་བཅོས་བྱས་ཟིན།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="411"/>
         <source>Choose one disk or partition at least</source>
-        <translation type="unfinished"></translation>
+        <translation>དཀྱིལ་སྡེ་སམ་དབྱེ་ཁུལ་གཅིག་ཙམ་འདེམས་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="448"/>
         <source>Previous</source>
-        <translation type="unfinished"></translation>
+        <translation>སྔ་མ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="451"/>
@@ -247,53 +247,53 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="564"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>ནང་སྟོང་ཚད་བསྒྱུར་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="566"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>བཟོ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="618"/>
         <source>Selected disks and partitions:</source>
-        <translation type="unfinished"></translation>
+        <translation>འདེམས་ཟིན་པའི་དཀྱིལ་སྡེ་དང་དབྱེ་ཁུལ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="661"/>
         <location filename="../widgets/createvgwidget.cpp" line="663"/>
         <source>VG capacity: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>VG ཚད། %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="668"/>
         <source>VG name: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>VG མིང་། %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="769"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>བེད་སྤྱོད་བྱས་པའི་ཚད་ལས་ཉུང་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="774"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>མང་ཤོས་ཚད་ལས་མང་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ལ་གཞི་གྲངས་མང་པོ་ཡོད། </translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="793"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>དེ་རྒྱབ་ཉར་བྱེད་པར་དུས་ཚོད་རིང་པོ་འགོར་སྲིད།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="794"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>མུ་མཐུད་བྱེད་འདོད་པ་ཡིན་ནམ།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="795"/>
@@ -310,7 +310,7 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>དཀྱིལ་སྡེ་/དབྱེ་ཁུལ་མཐུན་རྩིས་ཚད་གཞིའི་ཚོགས་པར་སྣོན་ན་དེར་རྣམ་གཞག་བསྒྱུར་ཏེ་གསང་ཨང་བསུབ་རྒྱུ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -322,28 +322,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1904"/>
         <source>Not enough space to back up data on %1, please clear disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 སྟེང་གི་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་པར་ནང་སྟོང་མི་འདང་། དཀྱིལ་སྡེའི་ནང་སྟོང་གཙང་བཤེར་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2069"/>
         <source>Existing volume group, creation failed. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་ཡོད་ཟིན་པས་བཟོ་བ་ཕམ་པ། བསྐྱར་འགོ་འཛུགས་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2073"/>
         <source>Failed to create a physical volume. Please refresh Disk Utility and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>དངོས་གཟུགས་ཚད་གཞི་བཟོ་མ་གྲུབ། དཀྱིལ་སྡེ་ཆས་གསར་བཏོད་བྱས་ཏེ་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2077"/>
         <source>Device input/output error. Please try again after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>སྒྲིག་ཆའི་འཇུག་/ཐོན་ནོར་འཁྲུལ། བསྐྱར་འགོ་འཛུགས་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2130"/>
         <location filename="../widgets/createvgwidget.cpp" line="2137"/>
         <source>Refreshing the page to reload disks</source>
-        <translation type="unfinished"></translation>
+        <translation>དྲ་ངོས་གསར་བཏོད་བྱས་ཏེ་དཀྱིལ་སྡེ་བསྐྱར་འཇུག</translation>
     </message>
 </context>
 <context>
@@ -433,56 +433,56 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="644"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>བཟོ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="651"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="658"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="670"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>ནང་སྟོང་ཚད་བསྒྱུར་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES གསང་སྦས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 གསང་སྦས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གསང་སྦས་མ་གྲུབ། བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གསང་བ་གྲོལ་མ་གྲུབ། བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གིས་གསང་སྦས་ཁྲེའུ་ཁ་མ་བརྒྱུས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཁུལ་བཟོ་མ་གྲུབ། བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ཡིག་ཆ་མ་ལག་བཟོ་མ་གྲུབ། བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
@@ -493,22 +493,22 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>DBUS ཚད་གཞིའི་ནོར་འཁྲུལ།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 འཛུལ་སྒྲིག་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གིས་འཛུལ་སྒྲིག་ཕྱོགས་ཁོངས་བཟོ་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གིས་འཛུལ་སྒྲིག་ཕྱོགས་ཁོངས་ཀྱི་བདག་པོ་བསྒྱུར་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
@@ -518,7 +518,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བཟོ་མ་གྲུབ། བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
 </context>
 <context>
@@ -526,22 +526,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="39"/>
         <source>Enter the password to decrypt the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>དཀྱིལ་སྡེའི་གསང་བ་གྲོལ་བའི་གསང་ཨང་འཇུག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="51"/>
         <source>Enter the password to decrypt the volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་ཀྱི་གསང་བ་གྲོལ་བའི་གསང་ཨང་འཇུག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="66"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་འཇུག་རོགས། </translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="71"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་གི་བརྡ་རྟགས།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="119"/>
@@ -553,42 +553,42 @@ will format it and remove its password.</source>
         <location filename="../widgets/decryptdialog.cpp" line="124"/>
         <source>Decrypt</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>གསང་བ་གྲོལ་བ།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="291"/>
         <source>Decrypting...</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་བ་གྲོལ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="190"/>
         <source>Please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 སྐར་མའི་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="271"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་སྟོང་བ་བཞག་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="309"/>
         <source>Decryption failed</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་བ་གྲོལ་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="325"/>
         <source>Password locked, please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་ལོགས་ཟིན། %1 སྐར་མའི་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="327"/>
         <source>Wrong password, %1 chances left</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་ནོར་བ། ད་དུང་གོ་སྐབས་ %1 ཡོད།</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="329"/>
         <source>Wrong password, only one chance left</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་ནོར་བ། ད་དུང་གོ་སྐབས་གཅིག་ཙམ་ཡོད།</translation>
     </message>
 </context>
 <context>
@@ -631,18 +631,18 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="211"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="217"/>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་གསར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="242"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
@@ -652,7 +652,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
-        <translation type="unfinished"></translation>
+        <translation>བདེ་ཐང་ཞིབ་བཤེར་གྱིས་སྒྲིག་ཆའི་རིགས་འདི་ལ་རྒྱབ་སྐྱོར་མི་བྱེད།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
@@ -829,54 +829,54 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="563"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ནང་གི་མཐུན་རྩིས་ཚད་གཞི་ཚང་མ་སྔོན་ལ་གྲོལ་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="575"/>
         <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབས་ན་གཞི་གྲངས་བསྐྱར་ལེན་མི་ཐུབ་པས། མུ་མཐུད་བྱེད་སྔོན་གཏན་འཁེལ་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བཟོས་ན་དཀྱིལ་སྡེ་རྣམས་རྣམ་གཞག་བསྒྱུར་རྒྱུ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 སྔོན་ལ་གྲོལ་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞིའི་ཚོགས་པ་བྲེལ་བཞིན་པས་བསུབ་མི་ཐུབ། བསྐྱར་འགོ་འཛུགས་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="662"/>
         <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བྲེལ་བཞིན་པས་བསུབ་མི་ཐུབ། བསྐྱར་འགོ་འཛུགས་རྗེས་བསྐྱར་ཚོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="667"/>
         <source>Failed to delete the logical volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞིའི་ཚོགས་པ་བསུབ་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="704"/>
         <source>Failed to delete the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བསུབ་མ་གྲུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="811"/>
         <source>Volume Groups</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་ཚང་མ།</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="865"/>
         <source>Disks</source>
-        <translation type="unfinished"></translation>
+        <translation>དཀྱིལ་སྡེ།</translation>
     </message>
 </context>
 <context>
@@ -918,7 +918,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
-        <translation type="unfinished"></translation>
+        <translation>བསྐྱར་རིམ།</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
@@ -1064,7 +1064,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1025"/>
         <source>but destroys data on and near bad sectors instead.</source>
-        <translation>འཕྲོ་བརླག་ཤོར་བའི་སྡེར་ལམ་སླར་གསོ་བྱེད་པ་འདིས་འཕྲོ་བརླག་ཤོར་བའི་སྡེར་ལམ་དང་དེའི་ཉེ་འཁོར་གྱི་སྡེར་ལམ་ཐོག་གི་ཡིག་ཆའི་གཞི་གྲངས་འཕྲོ་བརླག་གཏོང་སྲིད།</translation>
+        <translation>འོན་ཀྱང་སྡེར་ལམ་ངན་པ་དང་དེའི་ཉེ་འཁོར་གྱི་གཞི་གྲངས་ལ་གནོད་པ་བཟོ་གི་ཡོད།</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1026"/>
@@ -1263,12 +1263,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1420,12 +1420,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES གསང་སྦས།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 གསང་སྦས།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="149"/>
@@ -1490,28 +1490,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="307"/>
         <source>The action cannot be undone, please proceed with caution</source>
-        <translation type="unfinished"></translation>
+        <translation>བྱ་བ་འདི་ཕྱིར་ལོག་བྱེད་མི་ཐུབ། གཟབ་ནན་གྱིས་མུ་མཐུད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="309"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="313"/>
         <source>LV name</source>
-        <translation type="unfinished"></translation>
+        <translation>LV མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="315"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV ཡིག་ཆ་མ་ལག</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="317"/>
         <location filename="../widgets/formatedialog.cpp" line="516"/>
         <source>You may be able to recover files after the wipe.</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབ་རྗེས་ཡིག་ཆ་སྐྱར་ལེན་བྱེད་ཐུབ་སྲིད།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="320"/>
@@ -1529,12 +1529,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 ཚད་ལྡན་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། བསྐྱར་དུ་འཛུལ་སྒྲིག་བྱེད་སྔོན་གསང་བ་གྲོལ་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། བསྐྱར་དུ་འཛུལ་སྒྲིག་བྱེད་སྔོན་གསང་བ་གྲོལ་དགོས། རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་ལ་རྒྱབ་སྐྱོར་མེད་པའི་མ་ལག་གིས་དཀྱིལ་སྡེའི་གསང་བ་གྲོལ་མི་ཐུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
@@ -1549,12 +1549,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབ་རྗེས་ཡིག་ཆ་སྐྱར་ལེན་བྱེད་མི་ཐུབ་ལ་བྱ་བ་འདི་བདེན་པོ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་བོར་བ་སྤོང་བའི་ཆེད་དུ། གསང་ཨང་རྒྱབ་ཉར་བྱས་ཏེ་ཚུལ་བཞིན་ཉར་ཚགས་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1637,39 +1637,39 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
         <source>LV count:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV གྲངས་ཚད།</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="490"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>VG མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="495"/>
         <location filename="../widgets/infoshowwidget.cpp" line="498"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="568"/>
         <source>Volume name:</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཀྱི་མིང་།</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="573"/>
         <location filename="../widgets/infoshowwidget.cpp" line="576"/>
         <source>Logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི།</translation>
     </message>
 </context>
 <context>
@@ -1695,7 +1695,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="179"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས།</translation>
     </message>
 </context>
 <context>
@@ -1729,13 +1729,13 @@ will format it and remove its password.</source>
         <location filename="../widgets/mountdialog.cpp" line="71"/>
         <location filename="../widgets/mountdialog.cpp" line="75"/>
         <source>Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>/mnt སམ /media ཡང་ན་དེའི་ཕྱོགས་ཁོངས་འདེམས་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="79"/>
         <location filename="../widgets/mountdialog.cpp" line="80"/>
         <source>The mount point is illegal. Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>འཛུལ་སྒྲིག་ས་ཚིགས་མི་འོས། /mnt སམ /media ཡང་ན་དེའི་ཕྱོགས་ཁོངས་འདེམས་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="90"/>
@@ -1762,7 +1762,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="282"/>
         <source>Mounting failed: The selected mount point is not empty. Please select another one!</source>
-        <translation type="unfinished"></translation>
+        <translation>འཛུལ་སྒྲིག་མ་གྲུབ། འདེམས་ཟིན་པའི་འཛུལ་སྒྲིག་ས་ཚིགས་སྟོང་བ་མིན། གཞན་ཞིག་འདེམས་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="283"/>
@@ -1849,7 +1849,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="39"/>
         <source>Click %1 to increase the number of partitions. Click on each partition to change its name and file system.</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཁུལ་གྲངས་ཚད་མང་རུ་གཏོང་བར་ %1 མནན་རོགས། དབྱེ་ཁུལ་རེ་རེའི་སྟེང་མནན་ནས་དེའི་མིང་དང་ཡིག་ཆ་མ་ལག་བསྒྱུར་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="106"/>
@@ -1951,12 +1951,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 ཚད་ལྡན་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། གསང་སྦས་བྱས་ཡོད་ན་འཛུལ་སྒྲིག་སྔོན་གསང་བ་གྲོལ་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་བེད་སྤྱོད་བྱས་ནས་དཀྱིལ་སྡེ་གསང་སྦས་བྱེད། གསང་སྦས་བྱས་ཡོད་ན་འཛུལ་སྒྲིག་སྔོན་གསང་བ་གྲོལ་དགོས། རྒྱལ་ཁབ་ཀྱི་གསང་སྦས་རྩིས་འཁོར་ལ་རྒྱབ་སྐྱོར་མེད་པའི་མ་ལག་གིས་དཀྱིལ་སྡེའི་གསང་བ་གྲོལ་མི་ཐུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1966,17 +1966,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="862"/>
         <source>To encrypt a partition, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཁུལ་གསང་སྦས་བྱེད་པར་ 100 MiB ལས་ཆེ་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>དབྱེ་ཁུལ་གསར་པ་གསང་སྦས་བྱེད་པའི་གསང་ཨང་སྒྲིག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་བོར་བ་སྤོང་བའི་ཆེད་དུ། གསང་ཨང་རྒྱབ་ཉར་བྱས་ཏེ་ཚུལ་བཞིན་ཉར་ཚགས་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -1996,47 +1996,47 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="53"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="155"/>
         <source>Set a password to encrypt %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 གསང་སྦས་བྱེད་པའི་གསང་ཨང་སྒྲིག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་དྲ་སྟེང་ནས་བསྐྱར་སྒྲིག་སམ་ལེན་མི་ཐུབ།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="64"/>
         <source>Repeat password</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་བསྐྱར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="69"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་གི་བརྡ་རྟགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="73"/>
         <source>(Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>(གྲོས་ཐོགས)</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="83"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་འཇུག་རོགས། </translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="89"/>
         <source>Enter the password again</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་བསྐྱར་དུ་འཇུག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="95"/>
         <source>Enter a password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་གི་བརྡ་རྟགས་འཇུག་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="137"/>
@@ -2055,22 +2055,22 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="196"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="230"/>
         <source>The password exceeds the maximum length</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་རིང་ཚད་མང་ཤོས་ལས་བརྒལ་ཟིན།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="223"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་སྟོང་བ་བཞག་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="237"/>
         <source>Passwords do not match</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་མི་མཐུན།</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="244"/>
         <source>The password hint should differ from the password</source>
-        <translation type="unfinished"></translation>
+        <translation>གསང་ཨང་གི་བརྡ་རྟགས་གསང་ཨང་དང་མི་འདྲ་དགོས།</translation>
     </message>
 </context>
 <context>
@@ -2091,12 +2091,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="52"/>
         <source>Are you sure you want to delete the physical volume?</source>
-        <translation type="unfinished"></translation>
+        <translation>དངོས་གཟུགས་ཚད་གཞི་བསུབ་འདོད་པར་གཏན་ཁེལ་ཡིན་ནམ།</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="58"/>
         <source>To prevent data loss, back up data in the physical volume before deleting it</source>
-        <translation type="unfinished"></translation>
+        <translation>གཞི་གྲངས་བོར་བ་སྤོང་བའི་ཆེད། བསུབ་སྔོན་དངོས་གཟུགས་ཚད་གཞིའི་ནང་གི་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="65"/>
@@ -2113,22 +2113,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="103"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="210"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ལ་གཞི་གྲངས་མང་པོ་ཡོད། </translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="211"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>དེ་རྒྱབ་ཉར་བྱེད་པར་དུས་ཚོད་རིང་པོ་འགོར་སྲིད།</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="212"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>མུ་མཐུད་བྱེད་འདོད་པ་ཡིན་ནམ།</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="213"/>
@@ -2143,7 +2143,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="226"/>
         <source>Not enough space to back up data on %1, please delete the logical volume first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 སྟེང་གི་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་པར་ནང་སྟོང་མི་འདང་། སྔོན་ལ་མཐུན་རྩིས་ཚད་གཞི་བསུབ་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="227"/>
@@ -2153,7 +2153,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="254"/>
         <source>Failed to delete the physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>དངོས་གཟུགས་ཚད་གཞི་བསུབ་མ་གྲུབ།</translation>
     </message>
 </context>
 <context>
@@ -2166,12 +2166,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="51"/>
         <source>New capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་གསར་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="74"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>རང་འགུལ་གྱིས་ 4 MiB གི་གྲངས་ཆ་ཆ་ཚང་ལ་སྒྲིག་བཅོས་བྱས་ཟིན།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="87"/>
@@ -2182,7 +2182,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="94"/>
         <source>It will resize the logical volume space</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞིའི་ནང་སྟོང་ཚད་བསྒྱུར་རྒྱུ།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="100"/>
@@ -2203,12 +2203,12 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="190"/>
         <location filename="../widgets/resizedialog.cpp" line="299"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>མང་ཤོས་ཚད་ལས་མང་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
         <source>The file system does not support shrinking space</source>
-        <translation type="unfinished"></translation>
+        <translation>ཡིག་ཆ་མ་ལག་གིས་ནང་སྟོང་ཆུང་དུ་གཏོང་བ་ལ་རྒྱབ་སྐྱོར་མེད།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
@@ -2223,32 +2223,32 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="220"/>
         <location filename="../widgets/resizedialog.cpp" line="281"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>བེད་སྤྱོད་བྱས་པའི་ཚད་ལས་ཉུང་མི་ཆོག</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
         <source>To prevent data loss, back up data before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>གཞི་གྲངས་བོར་བ་སྤོང་བའི་ཆེད། ཆུང་དུ་གཏོང་སྔོན་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>ནང་སྟོང་ཆུང་དུ་གཏོང་སྔོན་འཛུལ་སྒྲིག་གྲོལ་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
         <source>The current device has been mounted and will be unmounted automatically. Please back up data in it to prevent data loss</source>
-        <translation type="unfinished"></translation>
+        <translation>ད་ལྟའི་སྒྲིག་ཆ་འཛུལ་སྒྲིག་བྱས་ཟིན་པས་རང་འགུལ་གྱིས་གྲོལ་རྒྱུ་ཡིན། གཞི་གྲངས་བོར་བ་སྤོང་བའི་ཆེད་དེའི་ནང་གི་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="326"/>
         <source>To prevent data loss, back up data in the logical volume before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>གཞི་གྲངས་བོར་བ་སྤོང་བའི་ཆེད། ཆུང་དུ་གཏོང་སྔོན་མཐུན་རྩིས་ཚད་གཞིའི་ནང་གི་གཞི་གྲངས་རྒྱབ་ཉར་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="362"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>ཡིག་ཆ་མ་ལག་གིས་ནང་སྟོང་ཚད་བསྒྱུར་བ་ལ་རྒྱབ་སྐྱོར་མེད།</translation>
     </message>
 </context>
 <context>
@@ -2301,28 +2301,28 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="38"/>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་གསར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="42"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="46"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="50"/>
         <source>Delete physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>དངོས་གཟུགས་ཚད་གཞི་བསུབ་པ།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="54"/>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་གསར་བཟོ།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="200"/>
@@ -2332,7 +2332,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>སྒྲིག་ཆ་འཛུལ་སྒྲིག་མི་ཐུབ། ཡིག་ཆ་མ་ལག་མ་རྙེད་པས་སམ་ཡིག་ཆ་མ་ལག་ལ་རྒྱབ་སྐྱོར་མེད།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2350,25 +2350,25 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="346"/>
         <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>ཡིག་ཆ་མ་ལག་གིས་ནང་སྟོང་ཚད་བསྒྱུར་བ་ལ་རྒྱབ་སྐྱོར་མེད།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞི་བཟོས་ན་དཀྱིལ་སྡེ་རྣམས་རྣམ་གཞག་བསྒྱུར་རྒྱུ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="390"/>
         <location filename="../widgets/titlewidget.cpp" line="424"/>
         <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 སྔོན་ལ་གྲོལ་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="402"/>
         <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>བསུབས་ན་གཞི་གྲངས་བསྐྱར་ལེན་མི་ཐུབ་པས། མུ་མཐུད་བྱེད་སྔོན་གཏན་འཁེལ་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="403"/>
@@ -2386,17 +2386,18 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>མ་ལག་རྒྱབ་ཉར་དང་སླར་གསོ་རྒྱུན་ལྡན་བྱེད་པར། 
+rootA དང་ rootB གཉིས་ཀ་ཚད་གཅིག་པར་བསྒྱུར་དགོས།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>The disks will be formatted if you create a volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ཚད་ཚོགས་བཟོས་ན་དཀྱིལ་སྡེ་རྣམས་རྣམ་གཞག་བསྒྱུར་རྒྱུ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="490"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ནང་གི་མཐུན་རྩིས་ཚད་གཞི་ཚང་མ་སྔོན་ལ་གྲོལ་རོགས།</translation>
     </message>
 </context>
 <context>
@@ -2416,7 +2417,7 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="41"/>
         <source>Make sure there are no programs running on the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་རྩིས་ཚད་གཞིའི་སྟེང་ལས་རིམ་འགུལ་བཞིན་མེད་པར་གཏན་ཁེལ་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="47"/>
@@ -2434,12 +2435,12 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="32"/>
         <source>Unmounting system disk may result in system crash</source>
-        <translation type="unfinished"></translation>
+        <translation>མ་ལག་དཀྱིལ་སྡེ་འཛུལ་སྒྲིག་གྲོལ་ན་མ་ལག་འཁྱོལ་སྲིད།</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="38"/>
         <source>I will take the risks that may arise</source>
-        <translation type="unfinished"></translation>
+        <translation>འབྱུང་སྲིད་པའི་ཉེན་ཁ་དེ་དག་ངས་འཁུར་རྒྱུ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="57"/>

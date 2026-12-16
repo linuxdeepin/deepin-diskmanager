@@ -2257,7 +2257,7 @@ sformatuje ją i usunie jej hasło.</translation>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dostępne:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>

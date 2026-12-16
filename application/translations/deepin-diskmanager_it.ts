@@ -1265,12 +1265,12 @@ per favore presta con attenzione</translation>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1639,12 +1639,12 @@ per favore presta con attenzione</translation>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
@@ -2260,7 +2260,7 @@ Localizzazione italiana a cura di Massimo A. Carofano.</translation>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Disponibile:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2365,7 +2365,7 @@ Localizzazione italiana a cura di Massimo A. Carofano.</translation>
         <location filename="../widgets/titlewidget.cpp" line="424"/>
         <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
-        <translation>Smonta %</translation>
+        <translation>Smonta prima %1</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="402"/>

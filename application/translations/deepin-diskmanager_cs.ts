@@ -101,22 +101,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="697"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte standardní algoritmus aes-xts-plain64 k zašifrování disku. Před opětovným připojením byste ho měli odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="703"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte státní kryptografický algoritmus sm4-xts-plain k zašifrování disku. Před opětovným připojením byste ho měli odšifrovat. Operační systémy, které státní kryptografický algoritmus nepodporují, nebudou moci disk odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro zašifrování svazku musí být větší než 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Abyste heslo neztratili, zálohujte si ho a bezpečně ho uchovávejte!</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -273,12 +273,12 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="769"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejméně než využitá kapacita</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="774"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejvýše maximální kapacita</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
@@ -310,7 +310,8 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidání disku/oddílu do logické skupiny svazků 
+jej zformátuje a odstraní jeho heslo.</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -450,39 +451,39 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování AES</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování SM4</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se zašifrovat %1, zkuste to prosím znovu!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se odšifrovat %1, zkuste to prosím znovu!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se zavřít kryptografickou mapu %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se vytvořit oddíly, zkuste to prosím znovu!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se vytvořit souborový systém %1, zkuste to prosím znovu!</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
@@ -493,22 +494,22 @@ will format it and remove its password.</source>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba parametru DBUS</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se připojit %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se vytvořit složky připojení %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se změnit vlastníka složek připojení %1</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
@@ -518,7 +519,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se vytvořit logický svazek, zkuste to prosím znovu!</translation>
     </message>
 </context>
 <context>
@@ -526,22 +527,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="39"/>
         <source>Enter the password to decrypt the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte heslo pro odšifrování disku</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="51"/>
         <source>Enter the password to decrypt the volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte heslo pro odšifrování skupiny svazků</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="66"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte heslo </translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="71"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Nápověda pro heslo</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="119"/>
@@ -553,42 +554,42 @@ will format it and remove its password.</source>
         <location filename="../widgets/decryptdialog.cpp" line="124"/>
         <source>Decrypt</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Odšifrovat</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="291"/>
         <source>Decrypting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Odšifrování...</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="190"/>
         <source>Please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Zkuste to znovu za %1 minut</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="271"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo nesmí být prázdné</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="309"/>
         <source>Decryption failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Odšifrování selhalo</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="325"/>
         <source>Password locked, please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo je uzamčeno, zkuste to prosím znovu za %1 minut</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="327"/>
         <source>Wrong password, %1 chances left</source>
-        <translation type="unfinished"></translation>
+        <translation>Nesprávné heslo, zbývá %1 pokusů</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="329"/>
         <source>Wrong password, only one chance left</source>
-        <translation type="unfinished"></translation>
+        <translation>Nesprávné heslo, zbývá pouze jedna příležitost</translation>
     </message>
 </context>
 <context>
@@ -919,7 +920,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Kola</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
@@ -1264,12 +1265,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1421,12 +1422,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování AES</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování SM4</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="149"/>
@@ -1530,12 +1531,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte standardní algoritmus aes-xts-plain64 k zašifrování disku. Před opětovným připojením byste ho měli odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte státní kryptografický algoritmus sm4-xts-plain k zašifrování disku. Před opětovným připojením byste ho měli odšifrovat. Operační systémy, které státní kryptografický algoritmus nepodporují, nebudou moci disk odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
@@ -1555,7 +1556,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Abyste heslo neztratili, zálohujte si ho a bezpečně ho uchovávejte!</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1638,12 +1639,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
@@ -1952,12 +1953,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte standardní algoritmus aes-xts-plain64 k zašifrování disku. Pokud je zašifrován, měli byste ho před připojením odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použijte státní kryptografický algoritmus sm4-xts-plain k zašifrování disku. Pokud je zašifrován, měli byste ho před připojením odšifrovat. Operační systémy, které státní kryptografický algoritmus nepodporují, nebudou moci disk odšifrovat.</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1967,17 +1968,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="862"/>
         <source>To encrypt a partition, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro zašifrování oddílu musí být větší než 100 MiB</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavte heslo pro zašifrování nového oddílu</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>Abyste heslo neztratili, zálohujte si ho a bezpečně ho uchovávejte!</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -1997,47 +1998,47 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="53"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="155"/>
         <source>Set a password to encrypt %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavte heslo pro zašifrování %1</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo nelze resetovat ani získat online</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="64"/>
         <source>Repeat password</source>
-        <translation type="unfinished"></translation>
+        <translation>Zopakovat heslo</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="69"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Nápověda pro heslo</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="73"/>
         <source>(Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Doporučeno)</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="83"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte heslo </translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="89"/>
         <source>Enter the password again</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte heslo znovu</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="95"/>
         <source>Enter a password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte nápovědu k heslu</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="137"/>
@@ -2056,22 +2057,22 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="196"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="230"/>
         <source>The password exceeds the maximum length</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo překračuje maximální délku</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="223"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Heslo nesmí být prázdné</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="237"/>
         <source>Passwords do not match</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadání hesla se neshodují</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="244"/>
         <source>The password hint should differ from the password</source>
-        <translation type="unfinished"></translation>
+        <translation>Nápověda k heslu se musí lišit od hesla</translation>
     </message>
 </context>
 <context>
@@ -2204,7 +2205,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="190"/>
         <location filename="../widgets/resizedialog.cpp" line="299"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejvýše maximální kapacita</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
@@ -2224,7 +2225,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="220"/>
         <location filename="../widgets/resizedialog.cpp" line="281"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejméně než využitá kapacita</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
@@ -2234,7 +2235,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>Před zmenšením jeho prostoru ho odpojte</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
@@ -2258,7 +2259,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dostupné:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2333,7 +2334,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení nelze připojit: nebyl nalezen žádný souborový systém nebo souborový systém není podporován</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2387,7 +2388,8 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>Abyste zajistili normální používání zálohy a obnovy systému, 
+rootA a rootB by měly být změněny na stejnou hodnotu</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>

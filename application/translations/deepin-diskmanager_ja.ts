@@ -6,17 +6,17 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="34"/>
         <source>Creating logical volumes on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 に論理ボリュームを作成中</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="36"/>
         <source>Click %1 to create a logical volume. </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 をクリックして論理ボリュームを作成します。 </translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="103"/>
         <source>VG Information</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 情報</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="117"/>
@@ -27,14 +27,14 @@
         <location filename="../widgets/createlvwidget.cpp" line="127"/>
         <location filename="../widgets/createlvwidget.cpp" line="292"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 名:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="136"/>
         <location filename="../widgets/createlvwidget.cpp" line="140"/>
         <location filename="../widgets/createlvwidget.cpp" line="984"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 名:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="148"/>
@@ -42,7 +42,7 @@
         <location filename="../widgets/createlvwidget.cpp" line="357"/>
         <location filename="../widgets/createlvwidget.cpp" line="985"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV ファイルシステム:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="221"/>
@@ -65,22 +65,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="259"/>
         <source>LV Information</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 情報</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="271"/>
         <source>Create LV:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV を作成:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="282"/>
         <source>Delete last logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>最後の論理ボリュームを削除</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="322"/>
         <source>LV capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 容量:</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="504"/>
@@ -101,22 +101,22 @@
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="697"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 標準アルゴリズムでディスクを暗号化します。再マウント前に復号する必要があります。</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="703"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain 国家暗号アルゴリズムでディスクを暗号化します。再マウント前に復号する必要があります。国家暗号アルゴリズムをサポートしないオペレーティングシステムではディスクを復号できません。</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="797"/>
         <source>To encrypt a volume, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームを暗号化するには 100 MiB より大きい必要があります</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="825"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを紛失しないよう、パスワードをバックアップして適切に保管してください！</translation>
     </message>
     <message>
         <location filename="../widgets/createlvwidget.cpp" line="826"/>
@@ -135,22 +135,22 @@
     <message>
         <location filename="../widgets/createpartitiontabledialog.cpp" line="41"/>
         <source>No partition table in this disk. Create a new one?</source>
-        <translation type="unfinished"></translation>
+        <translation>このディスクにはパーティションテーブルがありません。新しく作成しますか？</translation>
     </message>
     <message>
         <location filename="../widgets/createpartitiontabledialog.cpp" line="42"/>
         <source>Create</source>
-        <translation type="unfinished"></translation>
+        <translation>作成</translation>
     </message>
     <message>
         <location filename="../widgets/createpartitiontabledialog.cpp" line="47"/>
         <source>The disk has a partition table already. Replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>このディスクには既にパーティションテーブルがあります。置き換えますか？</translation>
     </message>
     <message>
         <location filename="../widgets/createpartitiontabledialog.cpp" line="48"/>
         <source>Replace</source>
-        <translation type="unfinished"></translation>
+        <translation>置き換え</translation>
     </message>
 </context>
 <context>
@@ -158,7 +158,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="54"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを作成</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="64"/>
@@ -168,7 +168,7 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="88"/>
         <source>Select disks or partitions to create a volume group and set its capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを作成するディスクまたはパーティションを選択し、容量を設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="93"/>
@@ -184,22 +184,22 @@
         <location filename="../widgets/createvgwidget.cpp" line="1885"/>
         <location filename="../widgets/createvgwidget.cpp" line="1948"/>
         <source>Capacity selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>選択容量: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="98"/>
         <source>The selected disks will be converted to dynamic disks, and you will not be able to start installed operating systems from the disks.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したディスクはダイナミックディスクに変換され、インストール済みのオペレーティングシステムをそのディスクから起動できなくなります。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="148"/>
         <source>No partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なパーティションがありません</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="219"/>
         <source>No disks or partitions available</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なディスクまたはパーティションがありません</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="253"/>
@@ -211,32 +211,32 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="256"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>次へ</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="281"/>
         <source>Selected disks/partitions</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したディスク/パーティション</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="318"/>
         <source>Set VG capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 容量を設定</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="323"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>4 MiB の整数倍に自動調整されます</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="411"/>
         <source>Choose one disk or partition at least</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクまたはパーティションを少なくとも1つ選択してください</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="448"/>
         <source>Previous</source>
-        <translation type="unfinished"></translation>
+        <translation>前へ</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="451"/>
@@ -247,53 +247,53 @@
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="564"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>容量を変更中...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="566"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>作成中...</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="618"/>
         <source>Selected disks and partitions:</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したディスクとパーティション:</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="661"/>
         <location filename="../widgets/createvgwidget.cpp" line="663"/>
         <source>VG capacity: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 容量: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="668"/>
         <source>VG name: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 名: %1</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="769"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>使用済み容量以上に設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="774"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>最大容量以下に設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="792"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 に大量のデータがあります。 </translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="793"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>バックアップには長時間かかる場合があります。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="794"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>続行しますか？</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="795"/>
@@ -310,7 +310,8 @@
         <location filename="../widgets/createvgwidget.cpp" line="1778"/>
         <source>Adding the disk/partition to a logical volume group 
 will format it and remove its password.</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスク/パーティションを論理ボリュームグループに追加すると 
+フォーマットされ、パスワードが削除されます。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1685"/>
@@ -322,28 +323,28 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="1904"/>
         <source>Not enough space to back up data on %1, please clear disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のデータをバックアップする十分な容量がありません。ディスクの空き容量を増やしてください</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2069"/>
         <source>Existing volume group, creation failed. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>既存のボリュームグループです。作成に失敗しました。再起動後に再試行してください。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2073"/>
         <source>Failed to create a physical volume. Please refresh Disk Utility and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>物理ボリュームの作成に失敗しました。ディスクユーティリティーを更新して再試行してください。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2077"/>
         <source>Device input/output error. Please try again after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスの入出力エラーです。再起動後に再試行してください。</translation>
     </message>
     <message>
         <location filename="../widgets/createvgwidget.cpp" line="2130"/>
         <location filename="../widgets/createvgwidget.cpp" line="2137"/>
         <source>Refreshing the page to reload disks</source>
-        <translation type="unfinished"></translation>
+        <translation>ページを更新してディスクを再読み込み中</translation>
     </message>
 </context>
 <context>
@@ -351,22 +352,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="449"/>
         <source>LBA: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>LBA: %1</translation>
     </message>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="450"/>
         <source>Cyl.: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>シリンダー: %1</translation>
     </message>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="451"/>
         <source>Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー: %1</translation>
     </message>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="452"/>
         <source>Cyl. elapsed time: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>シリンダー経過時間: %1</translation>
     </message>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="452"/>
@@ -376,7 +377,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/cylinderinfowidget.cpp" line="453"/>
         <source>Status: Repaired</source>
-        <translation type="unfinished"></translation>
+        <translation>状態: 修復済み</translation>
     </message>
 </context>
 <context>
@@ -384,36 +385,36 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="189"/>
         <source>Refreshing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>データを更新中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="208"/>
         <source>Initializing data...</source>
-        <translation type="unfinished"></translation>
+        <translation>データを初期化中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="256"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="677"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="768"/>
         <source>Mounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 をマウント中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="263"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="684"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="775"/>
         <source>Unmounting %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 をアンマウント中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="302"/>
         <source>Resizing %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のサイズを変更中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="309"/>
         <source>Creating a new partition...</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいパーティションを作成中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="468"/>
@@ -423,102 +424,102 @@ will format it and remove its password.</source>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="520"/>
         <source>Creating a partition table of %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のパーティションテーブルを作成中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="522"/>
         <source>Replacing the partition table of %1 ...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のパーティションテーブルを置き換え中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="644"/>
         <source>Creating...</source>
-        <translation type="unfinished"></translation>
+        <translation>作成中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="651"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="658"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>削除中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="670"/>
         <source>Resizing space...</source>
-        <translation type="unfinished"></translation>
+        <translation>容量を変更中...</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="708"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="867"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES 暗号化</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="710"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="869"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 暗号化</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="796"/>
         <source>Failed to encrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の暗号化に失敗しました。再試行してください！</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="800"/>
         <source>Failed to decrypt %1, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の復号に失敗しました。再試行してください！</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="804"/>
         <source>%1 failed to close the crypto map</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 で暗号化マップを閉じられませんでした</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="811"/>
         <source>Failed to create partitions, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションの作成に失敗しました。再試行してください！</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="815"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="850"/>
         <source>Failed to create %1 file system, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ファイルシステムの作成に失敗しました。再試行してください！</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="819"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>カーネルへのリクエスト送信に失敗しました</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="823"/>
         <location filename="../partedproxy/dmdbushandler.cpp" line="854"/>
         <source>DBUS parameter error</source>
-        <translation type="unfinished"></translation>
+        <translation>DBUS パラメータエラー</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="827"/>
         <source>Failed to mount %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のマウントに失敗しました</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="831"/>
         <source>%1 failed to create mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 でマウントフォルダーを作成できませんでした</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="835"/>
         <source>%1 failed to change the owner of mounting folders</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 でマウントフォルダーの所有者を変更できませんでした</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="839"/>
         <source>Creating partition table failed</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルの作成に失敗しました</translation>
     </message>
     <message>
         <location filename="../partedproxy/dmdbushandler.cpp" line="846"/>
         <source>Failed to create a logical volume, please try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームの作成に失敗しました。再試行してください！</translation>
     </message>
 </context>
 <context>
@@ -526,22 +527,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="39"/>
         <source>Enter the password to decrypt the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクを復号するパスワードを入力してください</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="51"/>
         <source>Enter the password to decrypt the volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを復号するパスワードを入力してください</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="66"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを入力してください </translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="71"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードのヒント</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="119"/>
@@ -553,42 +554,42 @@ will format it and remove its password.</source>
         <location filename="../widgets/decryptdialog.cpp" line="124"/>
         <source>Decrypt</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>復号</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="291"/>
         <source>Decrypting...</source>
-        <translation type="unfinished"></translation>
+        <translation>復号中...</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="190"/>
         <source>Please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 分後に再試行してください</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="271"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードは空にできません</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="309"/>
         <source>Decryption failed</source>
-        <translation type="unfinished"></translation>
+        <translation>復号に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="325"/>
         <source>Password locked, please try again %1 minutes later</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードがロックされています。%1 分後に再試行してください</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="327"/>
         <source>Wrong password, %1 chances left</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードが間違っています。残り %1 回です</translation>
     </message>
     <message>
         <location filename="../widgets/decryptdialog.cpp" line="329"/>
         <source>Wrong password, only one chance left</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードが間違っています。残り1回です</translation>
     </message>
 </context>
 <context>
@@ -616,12 +617,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="114"/>
         <source>Verify or repair bad sectors</source>
-        <translation type="unfinished"></translation>
+        <translation>不良セクタの検証または修復</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="120"/>
         <source>Create partition table</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルを作成</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="156"/>
@@ -631,33 +632,33 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="211"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを削除</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="217"/>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを作成</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="242"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを削除</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>閉じる</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="285"/>
         <source>Health checking does not support this type of device.</source>
-        <translation type="unfinished"></translation>
+        <translation>この種類のデバイスはヘルスチェックに対応していません。</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
         <source>Please unmount all partitions in the disk first</source>
-        <translation type="unfinished"></translation>
+        <translation>先にディスク内のすべてのパーティションをアンマウントしてください</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="322"/>
@@ -671,12 +672,14 @@ will format it and remove its password.</source>
         <source>All partitions in this disk will be merged and all data
  will be lost if creating a new partition table,
  please take it carefully</source>
-        <translation type="unfinished"></translation>
+        <translation>このディスクのすべてのパーティションは統合され、新しいパーティションテーブルを作成すると
+すべてのデータが失われます。
+慎重に操作してください</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="334"/>
         <source>Proceed</source>
-        <translation type="unfinished"></translation>
+        <translation>続行</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="334"/>
@@ -773,12 +776,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="487"/>
         <source>Failed to find the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクが見つかりませんでした</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="491"/>
         <source>Failed to get the partition info</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティション情報を取得できませんでした</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="495"/>
@@ -788,7 +791,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="499"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>カーネルへのリクエスト送信に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="506"/>
@@ -798,84 +801,84 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="516"/>
         <source>Unmounting successful</source>
-        <translation type="unfinished"></translation>
+        <translation>アンマウントに成功しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="521"/>
         <source>Unmounting failed</source>
-        <translation type="unfinished"></translation>
+        <translation>アンマウントに失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="532"/>
         <source>Creating partition table successful</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルの作成に成功しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="536"/>
         <source>Replacing partition table successful</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルの置き換えに成功しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="544"/>
         <source>Creating partition table failed</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルの作成に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="548"/>
         <source>Replacing partition table failed</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルの置き換えに失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="563"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>先に %1 内のすべての論理ボリュームをアンマウントしてください</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="575"/>
         <location filename="../widgets/devicelistwidget.cpp" line="628"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>削除するとデータは復元できません。続行する前に確認してください</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="592"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを作成するとディスクがフォーマットされます</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="616"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>先に %1 をアンマウントしてください</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="657"/>
         <source>The logical volume group is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームグループは使用中で削除できません。再起動後に再試行してください。</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="662"/>
         <location filename="../widgets/devicelistwidget.cpp" line="699"/>
         <source>The logical volume is busy and cannot be deleted. Please retry after reboot.</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームは使用中で削除できません。再起動後に再試行してください。</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="667"/>
         <source>Failed to delete the logical volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームグループの削除に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="704"/>
         <source>Failed to delete the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームの削除に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="811"/>
         <source>Volume Groups</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループ</translation>
     </message>
     <message>
         <location filename="../widgets/devicelistwidget.cpp" line="865"/>
         <source>Disks</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスク</translation>
     </message>
 </context>
 <context>
@@ -883,46 +886,46 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="36"/>
         <source>Verify or repair bad sectors</source>
-        <translation type="unfinished"></translation>
+        <translation>不良セクタの検証または修復</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="66"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="118"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1262"/>
         <source>Verify:</source>
-        <translation type="unfinished"></translation>
+        <translation>検証範囲:</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="71"/>
         <source>Cylinders</source>
-        <translation type="unfinished"></translation>
+        <translation>シリンダー</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="72"/>
         <source>Sectors</source>
-        <translation type="unfinished"></translation>
+        <translation>セクター</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="73"/>
         <source>MB</source>
-        <translation type="unfinished"></translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="114"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="119"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1263"/>
         <source>Method:</source>
-        <translation type="unfinished"></translation>
+        <translation>方法:</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="129"/>
         <source>Rounds</source>
-        <translation type="unfinished"></translation>
+        <translation>ラウンド数</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="130"/>
         <source>Timeout</source>
-        <translation type="unfinished"></translation>
+        <translation>タイムアウト</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="172"/>
@@ -932,12 +935,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="205"/>
         <source>Result:</source>
-        <translation type="unfinished"></translation>
+        <translation>結果:</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="229"/>
         <source>Excellent</source>
-        <translation type="unfinished"></translation>
+        <translation>優良</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="236"/>
@@ -953,23 +956,23 @@ will format it and remove its password.</source>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="271"/>
         <source>Exit</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>終了</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="276"/>
         <source>Reset</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>リセット</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="282"/>
         <source>Repair</source>
-        <translation type="unfinished"></translation>
+        <translation>修復</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="288"/>
         <source>Start Verify</source>
-        <translation type="unfinished"></translation>
+        <translation>検証を開始</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="293"/>
@@ -986,7 +989,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="303"/>
         <source>Verify Again</source>
-        <translation type="unfinished"></translation>
+        <translation>再検証</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="308"/>
@@ -1003,7 +1006,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1051"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1146"/>
         <source>Time elapsed:</source>
-        <translation type="unfinished"></translation>
+        <translation>経過時間:</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="344"/>
@@ -1017,22 +1020,22 @@ will format it and remove its password.</source>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1119"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1152"/>
         <source>Time left:</source>
-        <translation type="unfinished"></translation>
+        <translation>残り時間:</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="729"/>
         <source>Verifying cylinder: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>シリンダーを検証中: %1</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="794"/>
         <source>Verify completed</source>
-        <translation type="unfinished"></translation>
+        <translation>検証完了</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="816"/>
         <source>Disk verify completed. %1 bad blocks found.</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクの検証が完了しました。%1 個の不良ブロックが見つかりました。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="816"/>
@@ -1043,12 +1046,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1007"/>
         <source>The verifying disk contains mounted partitions, so you cannot repair it.</source>
-        <translation type="unfinished"></translation>
+        <translation>検証中のディスクにマウントされたパーティションがあるため修復できません。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1009"/>
         <source>Please unmount partitions and then repair the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションをアンマウントしてからディスクを修復してください。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1019"/>
@@ -1058,17 +1061,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1024"/>
         <source>Bad sector repairing cannot recover files,</source>
-        <translation type="unfinished"></translation>
+        <translation>不良セクタの修復はファイルを復元するものではなく、</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1025"/>
         <source>but destroys data on and near bad sectors instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>代わりに不良セクタおよびその付近のデータを破壊します。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1026"/>
         <source>Please back up all data before repair.</source>
-        <translation type="unfinished"></translation>
+        <translation>修復前にすべてのデータをバックアップしてください。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1040"/>
@@ -1080,48 +1083,48 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1041"/>
         <source>Start Repair</source>
-        <translation type="unfinished"></translation>
+        <translation>修復を開始</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1087"/>
         <source>Repairing cylinder: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>シリンダーを修復中: %1</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1124"/>
         <source>Repair completed. Cylinder: %1 repaired.</source>
-        <translation type="unfinished"></translation>
+        <translation>修復完了。シリンダー %1 を修復しました。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1127"/>
         <source>Disk repair completed. %1 bad blocks repaired.</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクの修復が完了しました。%1 個の不良ブロックを修復しました。</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1198"/>
         <source>Verifying for bad sectors, exit now?</source>
-        <translation type="unfinished"></translation>
+        <translation>不良セクタを検証中です。終了しますか？</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1198"/>
         <source>The verified information will not be reserved</source>
-        <translation type="unfinished"></translation>
+        <translation>検証情報は保存されません</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1199"/>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1226"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>終了</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1225"/>
         <source>Repairing bad sectors, exit now?</source>
-        <translation type="unfinished"></translation>
+        <translation>不良セクタを修復中です。終了しますか？</translation>
     </message>
     <message>
         <location filename="../widgets/diskbadsectorsdialog.cpp" line="1225"/>
         <source>The repairing information will not be reserved</source>
-        <translation type="unfinished"></translation>
+        <translation>修復情報は保存されません</translation>
     </message>
 </context>
 <context>
@@ -1262,27 +1265,27 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="45"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="47"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
         <source>Model:</source>
-        <translation type="unfinished"></translation>
+        <translation>モデル:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
         <source>Vendor:</source>
-        <translation type="unfinished"></translation>
+        <translation>ベンダー:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
         <source>Media Type:</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアの種類:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="51"/>
@@ -1297,7 +1300,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="52"/>
         <source>Interface:</source>
-        <translation type="unfinished"></translation>
+        <translation>インターフェース:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="52"/>
@@ -1312,22 +1315,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="53"/>
         <source>Capabilities:</source>
-        <translation type="unfinished"></translation>
+        <translation>機能:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="53"/>
         <source>Description:</source>
-        <translation type="unfinished"></translation>
+        <translation>説明:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="53"/>
         <source>Power On Hours:</source>
-        <translation type="unfinished"></translation>
+        <translation>電源投入時間:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="54"/>
         <source>Power Cycle Count:</source>
-        <translation type="unfinished"></translation>
+        <translation>電源投入回数:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="54"/>
@@ -1337,7 +1340,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="54"/>
         <source>Speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>速度:</translation>
     </message>
     <message>
         <location filename="../widgets/diskinfodisplaydialog.cpp" line="57"/>
@@ -1394,12 +1397,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="80"/>
         <source>Wipe %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 を消去</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="81"/>
         <source>It will erase all data on this disk, which will not be recovered</source>
-        <translation type="unfinished"></translation>
+        <translation>このディスク上のすべてのデータが消去され、復元できません</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="89"/>
@@ -1419,55 +1422,55 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="132"/>
         <source>AES Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>AES 暗号化</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="135"/>
         <source>SM4 Encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>SM4 暗号化</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="149"/>
         <source>Security:</source>
-        <translation type="unfinished"></translation>
+        <translation>セキュリティ:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="162"/>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Fast</source>
-        <translation type="unfinished"></translation>
+        <translation>高速</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="162"/>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Secure</source>
-        <translation type="unfinished"></translation>
+        <translation>安全</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="166"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>高度な設定</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="177"/>
         <location filename="../widgets/formatedialog.cpp" line="466"/>
         <source>It only deletes the partition info without erasing the files on the disk. Disk recovery tools may recover the files at a certain probability.</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスク上のファイルを消去せずにパーティション情報のみを削除します。ディスク復元ツールで一定の確率でファイルを復元できる場合があります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="183"/>
         <source>Wiping method:</source>
-        <translation type="unfinished"></translation>
+        <translation>消去方法:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>DoD 5220.22-M, 7 passes</source>
-        <translation type="unfinished"></translation>
+        <translation>DoD 5220.22-M、7 パス</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="191"/>
         <source>Gutmann, 35 passes</source>
-        <translation type="unfinished"></translation>
+        <translation>Gutmann、35 パス</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="252"/>
@@ -1479,43 +1482,43 @@ will format it and remove its password.</source>
         <location filename="../widgets/formatedialog.cpp" line="256"/>
         <source>Wipe</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>消去</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="304"/>
         <source>Failed to find the disk</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクが見つかりませんでした</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="307"/>
         <source>The action cannot be undone, please proceed with caution</source>
-        <translation type="unfinished"></translation>
+        <translation>この操作は元に戻せません。慎重に実行してください</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="309"/>
         <source>LV name:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 名:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="313"/>
         <source>LV name</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 名</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="315"/>
         <source>LV file system:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV ファイルシステム:</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="317"/>
         <location filename="../widgets/formatedialog.cpp" line="516"/>
         <source>You may be able to recover files after the wipe.</source>
-        <translation type="unfinished"></translation>
+        <translation>消去後にファイルを復元できる可能性があります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="320"/>
         <source>Failed to submit the request to the kernel</source>
-        <translation type="unfinished"></translation>
+        <translation>カーネルへのリクエスト送信に失敗しました</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="368"/>
@@ -1528,32 +1531,32 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="431"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. You should decrypt it before mounting it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 標準アルゴリズムでディスクを暗号化します。再マウント前に復号する必要があります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="441"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. You should decrypt it before mounting it again. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain 国家暗号アルゴリズムでディスクを暗号化します。再マウント前に復号する必要があります。国家暗号アルゴリズムをサポートしないオペレーティングシステムではディスクを復号できません。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="481"/>
         <source>It is a one-time secure wipe that complies with NIST 800-88 and writes 0, 1, and random data to the entire disk once. You will not be able to recover files, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>これは NIST 800-88 に準拠した1回限りの安全な消去で、ディスク全体に 0、1、およびランダムデータを1回書き込みます。ファイルは復元できず、処理には時間がかかります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="496"/>
         <source>It writes 0, 1, and random data to the entire disk several times. You can set the number of times to erase disks and overwrite data, but the process will be very slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスク全体に 0、1、およびランダムデータを複数回書き込みます。ディスクの消去とデータ上書きの回数を設定できますが、処理には非常に時間がかかります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="529"/>
         <source>You will not be able to recover files after the wipe, and the process will be slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>消去後にファイルを復元することはできず、処理には時間がかかります。</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="601"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを紛失しないよう、パスワードをバックアップして適切に保管してください！</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="602"/>
@@ -1564,17 +1567,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="679"/>
         <source>Wiping %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 を消去中</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="707"/>
         <source>&quot;%1&quot; wiped</source>
-        <translation type="unfinished"></translation>
+        <translation>"%1"を消去しました</translation>
     </message>
     <message>
         <location filename="../widgets/formatedialog.cpp" line="714"/>
         <source>Failed to wipe %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の消去に失敗しました</translation>
     </message>
 </context>
 <context>
@@ -1621,54 +1624,54 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="302"/>
         <source>Path:</source>
-        <translation type="unfinished"></translation>
+        <translation>パス:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="303"/>
         <source>Disk type:</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスクの種類:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="304"/>
         <source>Interface:</source>
-        <translation type="unfinished"></translation>
+        <translation>インターフェース:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="308"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="310"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="488"/>
         <source>LV count:</source>
-        <translation type="unfinished"></translation>
+        <translation>LV 数:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="490"/>
         <source>VG name:</source>
-        <translation type="unfinished"></translation>
+        <translation>VG 名:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="495"/>
         <location filename="../widgets/infoshowwidget.cpp" line="498"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループ</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="568"/>
         <source>Volume name:</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリューム名:</translation>
     </message>
     <message>
         <location filename="../widgets/infoshowwidget.cpp" line="573"/>
         <location filename="../widgets/infoshowwidget.cpp" line="576"/>
         <source>Logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリューム</translation>
     </message>
 </context>
 <context>
@@ -1689,12 +1692,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="160"/>
         <source>%1 partition table</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 パーティションテーブル</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/infotopframe.cpp" line="179"/>
         <source>Volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループ</translation>
     </message>
 </context>
 <context>
@@ -1702,7 +1705,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/mainwindow.cpp" line="104"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>更新</translation>
     </message>
 </context>
 <context>
@@ -1728,13 +1731,13 @@ will format it and remove its password.</source>
         <location filename="../widgets/mountdialog.cpp" line="71"/>
         <location filename="../widgets/mountdialog.cpp" line="75"/>
         <source>Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>/mnt または /media、またはそのサブディレクトリを選択してください。</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="79"/>
         <location filename="../widgets/mountdialog.cpp" line="80"/>
         <source>The mount point is illegal. Please select /mnt or /media, or its subdirectories.</source>
-        <translation type="unfinished"></translation>
+        <translation>マウントポイントが無効です。/mnt または /media、またはそのサブディレクトリを選択してください。</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="90"/>
@@ -1761,7 +1764,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="282"/>
         <source>Mounting failed: The selected mount point is not empty. Please select another one!</source>
-        <translation type="unfinished"></translation>
+        <translation>マウントに失敗しました: 選択したマウントポイントが空ではありません。別の場所を選択してください！</translation>
     </message>
     <message>
         <location filename="../widgets/mountdialog.cpp" line="283"/>
@@ -1848,7 +1851,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="39"/>
         <source>Click %1 to increase the number of partitions. Click on each partition to change its name and file system.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 をクリックしてパーティション数を増やします。各パーティションをクリックして名前とファイルシステムを変更します。</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="106"/>
@@ -1950,12 +1953,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="699"/>
         <source>Use the aes-xts-plain64 standard algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting.</source>
-        <translation type="unfinished"></translation>
+        <translation>aes-xts-plain64 標準アルゴリズムでディスクを暗号化します。暗号化されている場合は、マウント前に復号する必要があります。</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="705"/>
         <source>Use the sm4-xts-plain state cryptographic algorithm to encrypt the disk. If it is encrypted, you should decrypt it before mounting. Operating Systems that do not support the state cryptographic algorithm will not be able to decrypt the disk.</source>
-        <translation type="unfinished"></translation>
+        <translation>sm4-xts-plain 国家暗号アルゴリズムでディスクを暗号化します。暗号化されている場合は、マウント前に復号する必要があります。国家暗号アルゴリズムをサポートしないオペレーティングシステムではディスクを復号できません。</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="839"/>
@@ -1965,17 +1968,17 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="862"/>
         <source>To encrypt a partition, it should be larger than 100 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションを暗号化するには 100 MiB より大きい必要があります</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="871"/>
         <source>Set a password to encrypt the new partition</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいパーティションを暗号化するパスワードを設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="890"/>
         <source>To avoid losing the password, please back up your password and keep it properly!</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを紛失しないよう、パスワードをバックアップして適切に保管してください！</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/partitionwidget.cpp" line="891"/>
@@ -1995,47 +1998,47 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="53"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="155"/>
         <source>Set a password to encrypt %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 を暗号化するパスワードを設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="55"/>
         <source>The password cannot be reset or retrieved online</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードはリセットできず、オンラインで取得することもできません</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="59"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワード</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="64"/>
         <source>Repeat password</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードの確認</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="69"/>
         <source>Password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードのヒント</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="73"/>
         <source>(Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>(推奨)</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="83"/>
         <source>Enter a password </source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを入力してください </translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="89"/>
         <source>Enter the password again</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードを再入力してください</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="95"/>
         <source>Enter a password hint</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードのヒントを入力してください</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="137"/>
@@ -2054,22 +2057,22 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="196"/>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="230"/>
         <source>The password exceeds the maximum length</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードが最大長を超えています</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="223"/>
         <source>The password cannot be empty</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードは空にできません</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="237"/>
         <source>Passwords do not match</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードが一致しません</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/passwordinputdialog.cpp" line="244"/>
         <source>The password hint should differ from the password</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードのヒントはパスワードと異なる必要があります</translation>
     </message>
 </context>
 <context>
@@ -2090,12 +2093,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="52"/>
         <source>Are you sure you want to delete the physical volume?</source>
-        <translation type="unfinished"></translation>
+        <translation>物理ボリュームを削除してもよろしいですか？</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="58"/>
         <source>To prevent data loss, back up data in the physical volume before deleting it</source>
-        <translation type="unfinished"></translation>
+        <translation>データ損失を防ぐため、削除前に物理ボリューム内のデータをバックアップしてください</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="65"/>
@@ -2112,22 +2115,22 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="103"/>
         <source>Deleting...</source>
-        <translation type="unfinished"></translation>
+        <translation>削除中...</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="210"/>
         <source>A lot of data exists on %1, </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 に大量のデータがあります。 </translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="211"/>
         <source>which may take a long time to back it up.</source>
-        <translation type="unfinished"></translation>
+        <translation>バックアップには長時間かかる場合があります。</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="212"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>続行しますか？</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="213"/>
@@ -2142,7 +2145,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="226"/>
         <source>Not enough space to back up data on %1, please delete the logical volume first</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のデータをバックアップする十分な容量がありません。先に論理ボリュームを削除してください</translation>
     </message>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="227"/>
@@ -2152,7 +2155,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/removepvwidget.cpp" line="254"/>
         <source>Failed to delete the physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>物理ボリュームの削除に失敗しました</translation>
     </message>
 </context>
 <context>
@@ -2165,12 +2168,12 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="51"/>
         <source>New capacity:</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい容量:</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="74"/>
         <source>Auto adjusted to integral multiples of 4 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>4 MiB の整数倍に自動調整されます</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="87"/>
@@ -2181,7 +2184,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="94"/>
         <source>It will resize the logical volume space</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームの容量を変更します</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="100"/>
@@ -2202,12 +2205,12 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="190"/>
         <location filename="../widgets/resizedialog.cpp" line="299"/>
         <source>No more than the maximum capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>最大容量以下に設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
         <source>The file system does not support shrinking space</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルシステムは容量の縮小に対応していません</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="206"/>
@@ -2222,32 +2225,32 @@ will format it and remove its password.</source>
         <location filename="../widgets/resizedialog.cpp" line="220"/>
         <location filename="../widgets/resizedialog.cpp" line="281"/>
         <source>No less than the used capacity please</source>
-        <translation type="unfinished"></translation>
+        <translation>使用済み容量以上に設定してください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="227"/>
         <source>To prevent data loss, back up data before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>データ損失を防ぐため、縮小前にデータをバックアップしてください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="313"/>
         <source>Unmount it before shrinking its space</source>
-        <translation type="unfinished"></translation>
+        <translation>容量を縮小する前にアンマウントしてください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="323"/>
         <source>The current device has been mounted and will be unmounted automatically. Please back up data in it to prevent data loss</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイスはマウントされています。自動的にアンマウントされます。データ損失を防ぐため、データをバックアップしてください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="326"/>
         <source>To prevent data loss, back up data in the logical volume before shrinking it</source>
-        <translation type="unfinished"></translation>
+        <translation>データ損失を防ぐため、縮小前に論理ボリューム内のデータをバックアップしてください</translation>
     </message>
     <message>
         <location filename="../widgets/resizedialog.cpp" line="362"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルシステムは容量調整に対応していません</translation>
     </message>
 </context>
 <context>
@@ -2256,7 +2259,7 @@ will format it and remove its password.</source>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="266"/>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="350"/>
         <source>Available:</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能:</translation>
     </message>
     <message>
         <location filename="../widgets/customcontrol/sizeinfowidget.cpp" line="306"/>
@@ -2277,7 +2280,7 @@ will format it and remove its password.</source>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="34"/>
         <source>Wipe</source>
-        <translation type="unfinished"></translation>
+        <translation>消去</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="35"/>
@@ -2300,38 +2303,38 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="38"/>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>Create volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを作成</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="42"/>
         <source>Delete volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを削除</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="46"/>
         <source>Delete logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを削除</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="50"/>
         <source>Delete physical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>物理ボリュームを削除</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="54"/>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>Create logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを作成</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="200"/>
         <source>Cannot recognize its partition table</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティションテーブルを認識できません</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="246"/>
         <source>Unable to mount the device: no file system is found, or the file system is not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスをマウントできません: ファイルシステムが見つからないか、ファイルシステムがサポートされていません</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="247"/>
@@ -2349,25 +2352,25 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="346"/>
         <location filename="../widgets/titlewidget.cpp" line="440"/>
         <source>The file system does not support space adjustment</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルシステムは容量調整に対応していません</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="366"/>
         <source>The disks will be formatted if you create a logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリュームを作成するとディスクがフォーマットされます</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="390"/>
         <location filename="../widgets/titlewidget.cpp" line="424"/>
         <location filename="../widgets/titlewidget.cpp" line="603"/>
         <source>Unmount %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>先に %1 をアンマウントしてください</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="402"/>
         <location filename="../widgets/titlewidget.cpp" line="502"/>
         <source>Data cannot be recovered if deleted, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>削除するとデータは復元できません。続行する前に確認してください</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="403"/>
@@ -2385,17 +2388,18 @@ will format it and remove its password.</source>
         <location filename="../widgets/titlewidget.cpp" line="453"/>
         <source>To ensure the normal use of system backup and restore, 
 rootA and rootB should be resized to the same value</source>
-        <translation type="unfinished"></translation>
+        <translation>システムのバックアップと復元を正常に使用するため、
+rootA と rootB を同じ値に変更する必要があります</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="469"/>
         <source>The disks will be formatted if you create a volume group</source>
-        <translation type="unfinished"></translation>
+        <translation>ボリュームグループを作成するとディスクがフォーマットされます</translation>
     </message>
     <message>
         <location filename="../widgets/titlewidget.cpp" line="490"/>
         <source>Unmount all logical volumes in %1 first</source>
-        <translation type="unfinished"></translation>
+        <translation>先に %1 内のすべての論理ボリュームをアンマウントしてください</translation>
     </message>
 </context>
 <context>
@@ -2415,7 +2419,7 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="41"/>
         <source>Make sure there are no programs running on the logical volume</source>
-        <translation type="unfinished"></translation>
+        <translation>論理ボリューム上で実行中のプログラムがないことを確認してください</translation>
     </message>
     <message>
         <location filename="../widgets/unmountdialog.cpp" line="47"/>
@@ -2433,12 +2437,12 @@ rootA and rootB should be resized to the same value</source>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="32"/>
         <source>Unmounting system disk may result in system crash</source>
-        <translation type="unfinished"></translation>
+        <translation>システムディスクをアンマウントするとシステムがクラッシュする可能性があります</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="38"/>
         <source>I will take the risks that may arise</source>
-        <translation type="unfinished"></translation>
+        <translation>発生する可能性のあるリスクを引き受けます</translation>
     </message>
     <message>
         <location filename="../widgets/unmountwarningdialog.cpp" line="57"/>

@@ -217,7 +217,7 @@ void DecryptDialog::initData()
         qCDebug(appLog) << "[DecryptDialog] Decrypt error count is greater than 0:" << m_luksInfo.m_decryptErrCount;
         if (m_luksInfo.m_decryptErrCount >= 5) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 5 or more.";
-            QString text = tr("Please try again %1 minutes later");
+            
             QDateTime lastErrorTime = QDateTime::fromString(m_luksInfo.m_decryptErrorLastTime, "yyyy-MM-dd hh:mm:ss");
             QDateTime curDateTime = QDateTime::fromString(QDateTime::currentDateTime().toString("yyyy-MM-dd hh:mm:ss"), "yyyy-MM-dd hh:mm:ss");
             qint64 sec = lastErrorTime.secsTo(curDateTime);
@@ -225,16 +225,16 @@ void DecryptDialog::initData()
 
             if (m_luksInfo.m_decryptErrCount == 5) {
                 qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 5, updating data with 3 minutes delay.";
-                updateData(3, minutes, text);
+                updateData(3, minutes);
             } else if (m_luksInfo.m_decryptErrCount == 6) {
                 qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 6, updating data with 5 minutes delay.";
-                updateData(5, minutes, text);
+                updateData(5, minutes);
             } else if (m_luksInfo.m_decryptErrCount == 7) {
                 qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 7, updating data with 15 minutes delay.";
-                updateData(15, minutes, text);
+                updateData(15, minutes);
             } else if (m_luksInfo.m_decryptErrCount >= 8) {
                 qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 8 or more, updating data with 60 minutes delay.";
-                updateData(60, minutes, text);
+                updateData(60, minutes);
             }
         }
     }
@@ -259,12 +259,12 @@ void DecryptDialog::setPasswordEditStatus(const bool &isDisabled, const bool &is
     }
 }
 
-void DecryptDialog::updateData(const int &baseMinute, const int &minutes, const QString &message)
+void DecryptDialog::updateData(const int &baseMinute, const int &minutes)
 {
-    qCDebug(appLog) << "[DecryptDialog] Updating data: baseMinute=" << baseMinute << ", minutes=" << minutes << ", message=" << message;
+    qCDebug(appLog) << "[DecryptDialog] Updating data: baseMinute=" << baseMinute << ", minutes=" << minutes;
     if (minutes < baseMinute) {
         qCDebug(appLog) << "[DecryptDialog] Minutes passed is less than base minute, disabling password edit and decrypt button.";
-        setPasswordEditStatus(true, true, message.arg(baseMinute - minutes));
+        setPasswordEditStatus(true, true, tr("Please try again %n minutes later", nullptr, baseMinute - minutes));
         m_timer.start((baseMinute - minutes) * 60 * 1000);
         m_decryptButton->setDisabled(true);
     } else {
@@ -387,10 +387,10 @@ void DecryptDialog::onDecryptMessage(const LUKS_INFO &luks)
             button->show();
         }
 
-        QString text = tr("Password locked, please try again %1 minutes later");
+        QString text;
         if (luks.m_decryptErrCount < 5 && luks.m_decryptErrCount > 0) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count less than 5, showing remaining chances.";
-            text = tr("Wrong password, %1 chances left").arg(5 - luks.m_decryptErrCount);
+            text = tr("Wrong password, %n chances left", nullptr, 5 - luks.m_decryptErrCount);
             if ((5 - luks.m_decryptErrCount) == 1) {
                 qCDebug(appLog) << "[DecryptDialog] Only one chance left.";
                 text = tr("Wrong password, only one chance left");
@@ -399,22 +399,22 @@ void DecryptDialog::onDecryptMessage(const LUKS_INFO &luks)
             setPasswordEditStatus(false, true, text);
         } else if (luks.m_decryptErrCount == 5) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 5, locking password for 3 minutes.";
-            setPasswordEditStatus(true, true, text.arg(3));
+            setPasswordEditStatus(true, true, tr("Password locked, please try again %n minutes later", nullptr, 3));
             m_decryptButton->setDisabled(true);
             m_timer.start(3 * 60 * 1000);
         } else if (luks.m_decryptErrCount == 6) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 6, locking password for 5 minutes.";
-            setPasswordEditStatus(true, true, text.arg(5));
+            setPasswordEditStatus(true, true, tr("Password locked, please try again %n minutes later", nullptr, 5));
             m_decryptButton->setDisabled(true);
             m_timer.start(5 * 60 * 1000);
         } else if (luks.m_decryptErrCount == 7) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 7, locking password for 15 minutes.";
-            setPasswordEditStatus(true, true, text.arg(15));
+            setPasswordEditStatus(true, true, tr("Password locked, please try again %n minutes later", nullptr, 15));
             m_decryptButton->setDisabled(true);
             m_timer.start(15 * 60 * 1000);
         } else if (luks.m_decryptErrCount >= 8) {
             qCDebug(appLog) << "[DecryptDialog] Decrypt error count is 8 or more, locking password for 60 minutes.";
-            setPasswordEditStatus(true, true, text.arg(60));
+            setPasswordEditStatus(true, true, tr("Password locked, please try again %n minutes later", nullptr, 60));
             m_decryptButton->setDisabled(true);
             m_timer.start(60 * 60 * 1000);
         }

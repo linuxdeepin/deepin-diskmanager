@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-only
 
@@ -93,7 +93,7 @@ private:
      * @param minutes 已过时间
      * @param message 警告信息
      */
-    void updateData(const int &baseMinute, const int &minutes, const QString &message);
+    void updateData(const int &baseMinute, const int &minutes);
 
     /**
      * @brief 设置密码输入框

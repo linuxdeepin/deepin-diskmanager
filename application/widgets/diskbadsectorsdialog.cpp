@@ -898,7 +898,7 @@ void DiskBadSectorsDialog::onCheckComplete()
     messageBox.setObjectName("messageBox");
     messageBox.setAccessibleName("messageBox");
     // 磁盘检测完毕，共检查到xxx个坏道区域   确定
-    messageBox.setWarings(tr("Disk verify completed. %1 bad blocks found.").arg(badSectorsCount), "", tr("OK"), "ok");
+    messageBox.setWarings(tr("Disk verify completed. %n bad blocks found.", nullptr, badSectorsCount), "", tr("OK"), "ok");
     messageBox.exec();
 }
 
@@ -1233,7 +1233,7 @@ void DiskBadSectorsDialog::onRepairComplete()
     m_checkInfoLabel->setText(tr("Repair completed. Cylinder: %1 repaired.").arg(m_repairedCount)); // 修复完成，已修复XXXXXX柱面
 
     // 磁盘修复完毕，共修复xxx个坏道区域
-    DMessageManager::instance()->sendMessage(this, QIcon::fromTheme("://icons/deepin/builtin/ok.svg"), tr("Disk repair completed. %1 bad blocks repaired.").arg(m_repairedCount));
+    DMessageManager::instance()->sendMessage(this, QIcon::fromTheme("://icons/deepin/builtin/ok.svg"), tr("Disk repair completed. %n bad blocks repaired.", nullptr, m_repairedCount));
     DMessageManager::instance()->setContentMargens(this, QMargins(0, 0, 0, 20));
 }
 
